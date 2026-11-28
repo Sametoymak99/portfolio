@@ -48,6 +48,7 @@
 
 ## ✨ Portfolyo Web Sitesi Özellikleri
 
+- **İnteraktif 3 Modlu Mühendislik Simülasyonu:** Açılış sahnesinde çoklu ajan LLM/MQTT ağını (`01 // AI AGENTS`), batarya SLSQP Pareto cephesini (`02 // EV PARETO`) ve 7.000+ duraklı ulaşım çizge aramasını (`03 // 7K+ GRAPH`) canlı `Canvas` üzerinde simüle eden etkileşimli panel.
 - **Özgün Atmosferik Arka Plan:** İmleç ataletine duyarlı, 60 FPS `Canvas2D` harmonik topografik ışık katmanları ve mikro doku (film-grain) yüzeyi (`prefers-reduced-motion` uyumlu).
 - **Çift Dil Desteği (`TR` / `EN`):** Sayfa yenilemeden tüm arayüzü, proje teknik incelemelerini ve mühendislik notlarını anında Türkçe ve İngilizce arasında değiştirme.
 - **Karanlık & Aydınlık Editoryal Tema:** *Obsidian & Warm Copper* karanlık tema ve *Warm Alabaster Paper* aydınlık tema desteği (`localStorage` kalıcılığı ile).
@@ -60,9 +61,9 @@
 
 ```text
 portfolio/
-├── index.html               # Semantik HTML5 yapı, SEO, OpenGraph & JSON-LD şeması
+├── index.html               # Editoryal masthead, semantik HTML5 yapı, SEO & JSON-LD şeması
 ├── style.css                # Tasarım dizgesi (HSL renk jetonları, tipografi, duyarlı ızgara)
-├── main.js                  # TR/EN dil motoru, proje/makale verisi, modal & Canvas2D arka plan
+├── main.js                  # 3 modlu simülasyon motoru, TR/EN dil sistemi, modal & arka plan
 ├── assets/
 │   ├── favicon.svg          # Özel geometrik monogram SVG ikon
 │   ├── hero-sculpture.webp  # Optimize edilmiş (42 KB) 3B endüstriyel tasarım görseli
