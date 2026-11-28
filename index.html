@@ -1,169 +1,416 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Samet | Portfolio & Blog</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samet Oymak — AI Developer &amp; Bilgisayar Mühendisliği</title>
+  <meta name="description" content="Samet Oymak — İstanbul Medeniyet Üniversitesi Bilgisayar Mühendisliği öğrencisi. Çoklu ajan yapay zeka sistemleri (LLM), nümerik optimizasyon, algoritmalar ve full-stack web/mobil (Flutter &amp; PWA) geliştiricisi.">
+  <meta name="author" content="Samet Oymak">
+  <link rel="canonical" href="https://sametoymak99.github.io/portfolio/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sametoymak99.github.io/portfolio/">
+  <meta property="og:title" content="Samet Oymak — AI Systems, Optimization &amp; Software Engineering">
+  <meta property="og:description" content="Çoklu ajan LLM mimarileri, nümerik batarya optimizasyonu, graf algoritmaları ve canlı web/mobil ürünler.">
+  <meta property="og:image" content="https://sametoymak99.github.io/portfolio/assets/og-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Samet Oymak",
+    "url": "https://sametoymak99.github.io/portfolio/",
+    "email": "mailto:sametoymak123@gmail.com",
+    "jobTitle": "AI Developer & Computer Engineering Student",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "İstanbul Medeniyet Üniversitesi"
+    },
+    "sameAs": [
+      "https://github.com/Sametoymak99",
+      "https://www.linkedin.com/in/sametoymak"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="bg-gradient"></div>
-    <div class="bg-blur"></div>
-    <div class="bg-blur-alt"></div>
+  <!-- Bespoke Atmospheric Silk Flow Background & Tactile Film Grain -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="surface-vignette" aria-hidden="true"></div>
+  <div class="surface-grain" aria-hidden="true"></div>
 
-    <nav>
-        <a href="#" class="logo">SAMET.</a>
-        <div class="nav-links">
-            <a href="#about">Hakkımda</a>
-            <a href="#projects">Projeler</a>
-            <a href="#blog">Blog</a>
-            <a href="#contact">İletişim</a>
-            <button id="theme-toggle" style="background:none; border:1px solid var(--primary); color:var(--primary); padding:0.2rem 0.6rem; border-radius:10px; cursor:pointer; font-size:1.2rem;">🌓</button>
-        </div>
-    </nav>
+  <!-- Sticky Architectural Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" id="brand-logo" aria-label="Samet Oymak Ana Sayfa">
+        <span>SAMET OYMAK<span class="brand-dot">.</span></span>
+        <span class="brand-sub">/ AI &amp; CS</span>
+      </a>
 
-    <header class="hero">
-        <div class="hero-badge reveal">AI Developer & Computer Engineer</div>
-        <h1 class="reveal">Building things with <span>code</span></h1>
-        <p class="reveal" id="hero-desc">Yapay zeka sistemleri üzerine uzmanlaşmış, verinin gücünü anlamlı çözümlere dönüştüren bir Bilgisayar Mühendisiyim.</p>
-        <div class="btns reveal">
-            <a href="#projects" class="btn btn-primary">Projelerimi İncele</a>
-            <a href="https://github.com/Sametoymak99" target="_blank" class="btn" style="border: 1px solid var(--primary); margin-left: 1rem;">GitHub Profilim</a>
-        </div>
-    </header>
+      <nav class="nav-links" aria-label="Ana menü">
+        <a href="#projects" id="nav-projects" data-i18n="nav.projects">Projeler</a>
+        <a href="#stack" id="nav-stack" data-i18n="nav.stack">Yetkinlikler</a>
+        <a href="#about" id="nav-about" data-i18n="nav.about">Hakkımda</a>
+        <a href="#notes" id="nav-notes" data-i18n="nav.notes">Notlar</a>
+        <a href="#contact" id="nav-contact" data-i18n="nav.contact">İletişim</a>
+      </nav>
 
-    <section id="about">
-        <h2 class="section-title">Hakkımda</h2>
-        <div class="about-container">
-            <div class="about-text">
-                <p>
-                    Merhaba! Ben bir <strong>Bilgisayar Mühendisi</strong> ve <strong>Yapay Zeka Geliştiricisiyim</strong>. 
-                    Teknolojinin sınırlarını zorlamayı, büyük veri setlerinden anlamlı çıkarımlar yapmayı ve otonom karar verebilen sistemler tasarlamayı bir tutku olarak görüyorum.
-                </p>
-                <p>
-                    Akademik altyapımı modern AI kütüphaneleri ve mühendislik disiplinleriyle birleştirerek; doğal dil işleme (NLP), derin öğrenme (Deep Learning) ve veri analitiği konularında projeler geliştiriyorum. 
-                    GitHub'daki "Akıllı Şehir Rota Planlayıcı" ve kapsamlı "Veri Analizi" projelerim, algoritmik düşünce yapımın ve teknik yetkinliklerimin birer yansımasıdır.
-                </p>
-                <div style="margin-top: 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; text-align: left;">
-                    <div>
-                        <h4 style="color: var(--primary); margin-bottom: 0.5rem;">Çalışma Alanlarım</h4>
-                        <ul style="color: var(--text-muted); padding-left: 1rem;">
-                            <li>Doğal Dil İşleme (NLP)</li>
-                            <li>Görüntü İşleme (Computer Vision)</li>
-                            <li>Büyük Veri Analistliği</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 style="color: var(--primary); margin-bottom: 0.5rem;">Eğitim & Vizyon</h4>
-                        <ul style="color: var(--text-muted); padding-left: 1rem;">
-                            <li>Bilgisayar Mühendisliği</li>
-                            <li>Otonom Sistemler</li>
-                            <li>Veri Madenciliği</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="skill-tags">
-                    <span>Machine Learning</span>
-                    <span>Deep Learning</span>
-                    <span>Python & LLMs</span>
-                    <span>Algorithm Design</span>
-                    <span>Data Engineering</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects">
-        <h2 class="section-title">Öne Çıkan Projeler</h2>
-        <div class="projects-grid">
-            <!-- Project 1 -->
-            <div class="project-card" onclick="openDetails('route-planner')">
-                <div class="tag">Python</div>
-                <div class="tag">Algorithms</div>
-                <h3>Akıllı Şehir Rota Planlayıcı</h3>
-                <p>Şehir içi ulaşımı optimize eden, gelişmiş algoritmalarla çalışan rota hesaplama sistemi.</p>
-                <div class="project-tags">
-                    <span class="tag">A* Algorithm</span>
-                    <span class="tag">Dijkstra</span>
-                    <span class="tag">NetworkX</span>
-                </div>
-            </div>
-            <!-- Project 2 -->
-            <div class="project-card" onclick="openDetails('data-analysis')">
-                <div class="tag">Python</div>
-                <div class="tag">Pandas</div>
-                <h3>Veri Analizi Kütüphanesi</h3>
-                <p>Büyük veri setlerini işlemek ve görselleştirmek için geliştirilmiş kapsamlı araç seti.</p>
-                <div class="project-tags">
-                    <span class="tag">Matplotlib</span>
-                    <span class="tag">NumPy</span>
-                    <span class="tag">Seaborn</span>
-                </div>
-            </div>
-            <!-- Project 3 -->
-            <div class="project-card" onclick="openDetails('dsa')">
-                <div class="tag">Java</div>
-                <div class="tag">Algorithms</div>
-                <h3>DSA Implementations</h3>
-                <p>Veri yapıları ve algoritmaların performans odaklı implementasyonları.</p>
-                <div class="project-tags">
-                    <span class="tag">Sorting</span>
-                    <span class="tag">Graphs</span>
-                    <span class="tag">Trees</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="blog">
-        <h2 class="section-title">Blog & Notlar</h2>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
-            <div class="project-card" style="display: block;" onclick="openDetails('blog-perf')">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
-                   <span class="tag">Teknoloji</span>
-                   <span style="font-size: 0.8rem; color: var(--text-muted);">Mart 2024</span>
-                </div>
-                <h4>Yazılımda Performans: Altın Kurullar</h4>
-                <p>Karmaşık algoritmaların zaman ve bellek kullanımını nasıl optimize edebiliriz? Kendi projelerimden örneklerle.</p>
-                <div style="margin-top: 1rem; color: var(--primary); font-weight: 600;">Devamını Oku &rarr;</div>
-            </div>
-            <div class="project-card" style="display: block;" onclick="openDetails('blog-data')">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
-                   <span class="tag">Python</span>
-                   <span style="font-size: 0.8rem; color: var(--text-muted);">Şubat 2024</span>
-                </div>
-                <h4>Veri Analizi Neden Önemlidir?</h4>
-                <p>Pandas ve NumPy kullanarak veri dünyasına ilk adımı atın. Neden her yazılımcı biraz veri bilmeli?</p>
-                <div style="margin-top: 1rem; color: var(--primary); font-weight: 600;">Devamını Oku &rarr;</div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" style="text-align: center;">
-        <h2 class="section-title">İletişim</h2>
-        <p style="margin-bottom: 2rem; color: var(--text-muted); font-size: 1.2rem;">Yeni bir proje fikrin mi var? Benimle iletişime geçmekten çekinme.</p>
-        <div style="display: flex; justify-content: center; gap: 1.5rem;">
-            <a href="mailto:sametoymak123@gmail.com" class="btn btn-primary">E-posta Gönder</a>
-            <a href="https://github.com/Sametoymak99" target="_blank" class="btn" style="border:1px solid rgba(255,255,255,0.1)">GitHub'da Git</a>
-        </div>
-    </section>
-
-    <!-- Modal for Project Details -->
-    <div class="modal" id="modal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeDetails()">&times;</span>
-            <div id="modal-body"></div>
-        </div>
+      <div class="nav-controls">
+        <button type="button" class="control-btn" id="lang-toggle" aria-label="Dili değiştir / Switch language">
+          <span id="lang-label">EN</span>
+        </button>
+        <button type="button" class="control-btn" id="theme-toggle" aria-label="Temayı değiştir / Toggle theme">
+          <span id="theme-label">LIGHT</span>
+        </button>
+        <button type="button" class="control-btn mobile-menu-toggle" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menüyü aç">
+          <span>MENU</span>
+        </button>
+      </div>
     </div>
 
-    <footer>
-        <p>&copy; 2024 Samet Oymak. Tüm hakları saklıdır.</p>
-        <div style="margin-top: 1rem; display: flex; justify-content: center; gap: 1rem;">
-            <a href="https://github.com/Sametoymak99" target="_blank" style="color: var(--text-muted); text-decoration:none;">GitHub</a>
-            <a href="#" style="color: var(--text-muted); text-decoration:none;">LinkedIn</a>
-        </div>
-    </footer>
+    <!-- Mobile Responsive Drawer -->
+    <nav class="mobile-nav-drawer" id="mobile-drawer" aria-label="Mobil menü">
+      <a href="#projects" data-i18n="nav.projects">Projeler</a>
+      <a href="#stack" data-i18n="nav.stack">Yetkinlikler</a>
+      <a href="#about" data-i18n="nav.about">Hakkımda</a>
+      <a href="#notes" data-i18n="nav.notes">Notlar</a>
+      <a href="#contact" data-i18n="nav.contact">İletişim</a>
+    </nav>
+  </header>
 
-    <script src="main.js"></script>
+  <main id="top">
+    <!-- Editorial Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow hero-kicker" data-i18n="hero.kicker">
+            İSTANBUL MEDENİYET ÜNİVERSİTESİ • BİLGİSAYAR MÜHENDİSLİĞİ
+          </div>
+
+          <h1 class="hero-title" data-i18n-html="hero.title">
+            Algoritmaları, nümerik modelleri ve yapay zeka ajanlarını <span class="serif-italic">gerçek dünya yazılımlarına</span> dönüştürüyorum.
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Merhaba, ben Samet Oymak. Yerel ve bulut tabanlı büyük dil modelleriyle (LLM) çalışan çoklu ajan mimarileri, bilimsel optimizasyon simülasyonları ve yüksek etkileşimli web/mobil ürünler geliştiriyorum.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="cta-explore-projects">
+              <span data-i18n="hero.ctaPrimary">Projeleri İncele</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="cta-contact" data-i18n="hero.ctaSecondary">
+              İletişime Geç
+            </a>
+            <a href="https://github.com/Sametoymak99" target="_blank" rel="noopener noreferrer" class="btn-icon-link" id="hero-github-link" aria-label="GitHub Profili" title="GitHub (@Sametoymak99)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+                <path d="M9 18c-4.51 2-5-2-7-2"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/sametoymak" target="_blank" rel="noopener noreferrer" class="btn-icon-link" id="hero-linkedin-link" aria-label="LinkedIn Profili" title="LinkedIn (in/sametoymak)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect width="4" height="12" x="2" y="9"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-value">10+</div>
+              <div class="metric-label" data-i18n="hero.metric1">Açık Kaynak GitHub Deposu</div>
+            </div>
+            <div>
+              <div class="metric-value">3</div>
+              <div class="metric-label" data-i18n="hero.metric2">Canlı Web Uygulaması &amp; Colab</div>
+            </div>
+            <div>
+              <div class="metric-value">3.22 / 4.00</div>
+              <div class="metric-label" data-i18n="hero.metric3">3. Sınıf Lisans GNO</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-visual-card" id="hero-specimen" aria-label="Sistem Mimarisi Görseli">
+          <div class="specimen-topbar">
+            <span>SYS.2026 // SAMET.OYMAK</span>
+            <span class="specimen-status">
+              <span class="specimen-status-dot"></span>
+              <span data-i18n="hero.specimenStatus">AKTİF GELİŞTİRME</span>
+            </span>
+          </div>
+          <div class="specimen-media">
+            <img src="assets/hero-sculpture.webp" width="960" height="720" alt="Soyut endüstriyel cam, titanyum ve bronz geometrik mühendislik heykeli">
+          </div>
+          <div class="specimen-footer">
+            <span data-i18n="hero.specimenFocus">ODAK: AI AGENTS • OPTIMIZATION • FULL-STACK</span>
+            <span>41.0082° N, 28.9784° E</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-heading-group">
+            <span class="eyebrow" data-i18n="projects.eyebrow">01 // SEÇİLİ ÇALIŞMALAR</span>
+            <h2 class="section-title" data-i18n="projects.title">Öne Çıkan Mühendislik Projeleri</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">
+              Çoklu ajan yapay zeka asistanlarından nümerik batarya optimizasyonuna ve gerçek zamanlı harita destekli sosyal platformlara uzanan güncel çalışmalarım.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Proje kategorileri">
+            <button type="button" class="filter-btn active" id="filter-all" data-filter="all" data-i18n="projects.filterAll">Tümü (6)</button>
+            <button type="button" class="filter-btn" id="filter-ai" data-filter="ai" data-i18n="projects.filterAi">Yapay Zeka &amp; Ajanlar</button>
+            <button type="button" class="filter-btn" id="filter-fullstack" data-filter="fullstack" data-i18n="projects.filterFullstack">Web &amp; Mobil</button>
+            <button type="button" class="filter-btn" id="filter-algo" data-filter="algo" data-i18n="projects.filterAlgo">Algoritma &amp; Optimizasyon</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated cleanly via main.js for seamless TR/EN reactivity -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Capabilities Matrix -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-heading-group">
+            <span class="eyebrow" data-i18n="stack.eyebrow">02 // TEKNİK YETKİNLİKLER</span>
+            <h2 class="section-title" data-i18n="stack.title">Teknoloji Yığını &amp; Çalışma Alanları</h2>
+            <p class="section-subtitle" data-i18n="stack.subtitle">
+              Bilgisayar bilimi temellerini modern yapay zeka modelleri, bilimsel hesaplama araçları ve ölçeklenebilir uygulama mimarileriyle birleştiriyorum.
+            </p>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal-up">
+          <div class="stack-column">
+            <span class="stack-num">01 / AI &amp; LLM</span>
+            <h3 class="stack-heading" data-i18n="stack.col1Title">Yapay Zeka &amp; Ajanlar</h3>
+            <p class="stack-desc" data-i18n="stack.col1Desc">Yerel ve bulut modelleriyle otonom görev yürütme ve görü sistemleri.</p>
+            <ul class="stack-items">
+              <li><span>PyTorch &amp; ANN / CNN</span><span class="stack-level">DL</span></li>
+              <li><span>Ollama (DeepSeek / Qwen)</span><span class="stack-level">Local LLM</span></li>
+              <li><span>Gemini API &amp; Tool Calling</span><span class="stack-level">Agents</span></li>
+              <li><span>Scikit-Learn &amp; NLP</span><span class="stack-level">ML</span></li>
+              <li><span>OpenCV</span><span class="stack-level">Vision</span></li>
+            </ul>
+          </div>
+
+          <div class="stack-column">
+            <span class="stack-num">02 / SOFTWARE</span>
+            <h3 class="stack-heading" data-i18n="stack.col2Title">Yazılım, Web &amp; Mobil</h3>
+            <p class="stack-desc" data-i18n="stack.col2Desc">Uçtan uca çapraz platform mobil uygulamalar ve gerçek zamanlı web servisleri.</p>
+            <ul class="stack-items">
+              <li><span>Python &amp; Java (Spring)</span><span class="stack-level">Core</span></li>
+              <li><span>C &amp; C++</span><span class="stack-level">Systems</span></li>
+              <li><span>Flutter &amp; Dart (Riverpod)</span><span class="stack-level">Mobile</span></li>
+              <li><span>HTML5 / CSS3 / JS (PWA)</span><span class="stack-level">Web</span></li>
+              <li><span>Supabase (PostGIS / Auth)</span><span class="stack-level">Backend</span></li>
+            </ul>
+          </div>
+
+          <div class="stack-column">
+            <span class="stack-num">03 / ALGORITHMS</span>
+            <h3 class="stack-heading" data-i18n="stack.col3Title">Algoritma &amp; Nümerik</h3>
+            <p class="stack-desc" data-i18n="stack.col3Desc">Matematiksel modelleme, diferansiyel denklemler ve çizge optimizasyonu.</p>
+            <ul class="stack-items">
+              <li><span>Dijkstra, A* &amp; State-BFS</span><span class="stack-level">Graphs</span></li>
+              <li><span>SLSQP, Adam &amp; GD</span><span class="stack-level">Optim</span></li>
+              <li><span>RK4 / ODE Simülasyon</span><span class="stack-level">Numeric</span></li>
+              <li><span>NumPy, Pandas &amp; SciPy</span><span class="stack-level">Data</span></li>
+              <li><span>MATLAB</span><span class="stack-level">Modeling</span></li>
+            </ul>
+          </div>
+
+          <div class="stack-column">
+            <span class="stack-num">04 / IOT &amp; INFRA</span>
+            <h3 class="stack-heading" data-i18n="stack.col4Title">Donanım &amp; Altyapı</h3>
+            <p class="stack-desc" data-i18n="stack.col4Desc">Gömülü sistem haberleşmesi, coğrafi veri işleme ve sürekli entegrasyon.</p>
+            <ul class="stack-items">
+              <li><span>ESP32 &amp; Arduino</span><span class="stack-level">Embedded</span></li>
+              <li><span>MQTT &amp; REST API</span><span class="stack-level">Protocols</span></li>
+              <li><span>GeoJSON &amp; Leaflet OSM</span><span class="stack-level">Spatial</span></li>
+              <li><span>Git &amp; GitHub Actions</span><span class="stack-level">CI/CD</span></li>
+              <li><span>Streamlit &amp; Colab</span><span class="stack-level">Deploy</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education Timeline -->
+    <section class="section" id="about">
+      <div class="container about-education-grid">
+        <div class="reveal-up">
+          <span class="eyebrow" data-i18n="about.eyebrow">03 // PROFİL &amp; YAKLAŞIM</span>
+          <h2 class="section-title" data-i18n="about.title">Mühendislik Yaklaşımım</h2>
+          <div class="prose-block" style="margin-top: 1.5rem;">
+            <p data-i18n-html="about.p1">
+              <strong>İstanbul Medeniyet Üniversitesi Bilgisayar Mühendisliği</strong> 3. sınıf öğrencisiyim. Teorik bilgisayar bilimi ve matematiksel optimizasyon temellerini, doğrudan kullanılabilen gerçek dünya yazılımlarına dönüştürmeye odaklanıyorum.
+            </p>
+            <p data-i18n-html="about.p2">
+              Çalışmalarımda özellikle <strong>yerel büyük dil modelleri (Ollama, DeepSeek, Qwen Coder)</strong> ile bulut tabanlı ajan sistemlerini birleştiren otonom asistanlar, <strong>diferansiyel denklem tabanlı enerji optimizasyonu</strong> ve gerçek zamanlı <strong>harita/konum tabanlı sosyal platformlar</strong> üzerinde derinleşiyorum.
+            </p>
+            <p data-i18n-html="about.p3">
+              Yazılımı yalnızca ekran üzerinde çalışan kod olarak değil; MQTT ve ESP32 aracılığıyla fiziksel dünyayla etkileşime giren, ölçülebilir performans üreten bütüncül bir mühendislik disiplini olarak ele alıyorum.
+            </p>
+          </div>
+
+          <div class="languages-strip" aria-label="Yabancı Dil Bilgisi">
+            <div class="lang-card">
+              <div class="lang-name" data-i18n="about.langTr">Türkçe</div>
+              <div class="lang-proficiency" data-i18n="about.langTrLevel">ANA DİL</div>
+            </div>
+            <div class="lang-card">
+              <div class="lang-name" data-i18n="about.langEn">İngilizce</div>
+              <div class="lang-proficiency">B2 • UPPER-INT</div>
+            </div>
+            <div class="lang-card">
+              <div class="lang-name" data-i18n="about.langDe">Almanca</div>
+              <div class="lang-proficiency">B1 • INTERMEDIATE</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal-up" id="education">
+          <span class="eyebrow" data-i18n="edu.eyebrow">EĞİTİM &amp; SERTİFİKALAR</span>
+          <h3 class="section-title" style="font-size: clamp(1.5rem, 2.5vw, 2rem); margin-bottom: 1.5rem;" data-i18n="edu.title">Akademik Geçmiş</h3>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-period" data-i18n="edu.item1Period">2024 — DEVAM EDİYOR • İSTANBUL</span>
+              <h4 class="timeline-title" data-i18n="edu.item1Title">Bilgisayar Mühendisliği Lisans (3. Sınıf)</h4>
+              <div class="timeline-org">İstanbul Medeniyet Üniversitesi</div>
+              <p class="timeline-detail" data-i18n="edu.item1Detail">
+                Veri Yapıları ve Algoritmalar, Nesne Yönelimli Programlama, Nümerik Analiz, Derin Öğrenme, Görüntü İşleme ve Mobil Uygulama Geliştirme odaklı lisans eğitimi.
+              </p>
+              <span class="credential-code">GNO / GPA: 3.22 / 4.00</span>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-period" data-i18n="edu.item2Period">MAYIS 2026 • SERTİFİKA</span>
+              <h4 class="timeline-title" data-i18n="edu.item2Title">Python ile Makine Öğrenmesi</h4>
+              <div class="timeline-org">BTK Akademi</div>
+              <p class="timeline-detail" data-i18n="edu.item2Detail">
+                Veri ön işleme, özellik mühendisliği, denetimli/denetimsiz öğrenme modelleri ve model doğrulama teknikleri üzerine uygulamalı uzmanlık eğitimi.
+              </p>
+              <span class="credential-code">ID: PvgbwhkWk9N</span>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-period" data-i18n="edu.item3Period">2025 — 2026 • ARAŞTIRMA &amp; AÇIK KAYNAK</span>
+              <h4 class="timeline-title" data-i18n="edu.item3Title">Bağımsız AI Ajanları &amp; Ürün Geliştirme</h4>
+              <div class="timeline-org">GitHub (@Sametoymak99)</div>
+              <p class="timeline-detail" data-i18n="edu.item3Detail">
+                F.R.I.D.A.Y. NEXUS çoklu ajan sistemi, Stanford/NASA veri setleriyle EV batarya şarj optimizasyonu ve Toplan &amp; Oyna canlı PWA/Flutter platformunun geliştirilmesi.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Notes / Technical Writing -->
+    <section class="section" id="notes">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-heading-group">
+            <span class="eyebrow" data-i18n="notes.eyebrow">04 // MÜHENDİSLİK NOTLARI</span>
+            <h2 class="section-title" data-i18n="notes.title">Teknik Yazılar &amp; Araştırma Notları</h2>
+            <p class="section-subtitle" data-i18n="notes.subtitle">
+              Geliştirdiğim projelerde karşılaştığım algoritmik problemler, mimari kararlar ve optimizasyon bulguları üzerine teknik notlar.
+            </p>
+          </div>
+        </div>
+
+        <div class="notes-list" id="notes-grid">
+          <!-- Populated cleanly via main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" style="border-bottom: none;">
+      <div class="container">
+        <div class="contact-panel reveal-up">
+          <div class="contact-copy">
+            <span class="eyebrow" data-i18n="contact.eyebrow">05 // İLETİŞİM</span>
+            <h2 class="contact-title" data-i18n="contact.title">Birlikte yeni bir sistem inşa edelim.</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              Staj olanakları, açık kaynak iş birlikleri, yapay zeka projeleri veya teknik fikir alışverişi için bana doğrudan e-posta ya da LinkedIn üzerinden ulaşabilirsiniz.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:sametoymak123@gmail.com" class="btn btn-primary" id="contact-mailto-btn">
+              <span data-i18n="contact.sendEmail">E-posta Gönder</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+            <button type="button" class="btn btn-secondary" id="copy-email-btn">
+              <span>sametoymak123@gmail.com</span>
+            </button>
+            <a href="https://www.linkedin.com/in/sametoymak" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="contact-linkedin-btn">
+              <span>LinkedIn</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+            <a href="https://github.com/Sametoymak99" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="contact-github-btn">
+              <span>GitHub</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">&copy; 2026 Samet Oymak. İstanbul'da tasarlandı ve geliştirildi.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Sametoymak99" target="_blank" rel="noopener noreferrer" id="footer-github">GitHub</a>
+        <a href="https://www.linkedin.com/in/sametoymak" target="_blank" rel="noopener noreferrer" id="footer-linkedin">LinkedIn</a>
+        <a href="mailto:sametoymak123@gmail.com" id="footer-email">E-posta</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Case-Study & Article Reader Modal -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="modal-kicker">PROJE DETAYI</span>
+          <h3 class="modal-title" id="modal-title">Başlık</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Kapat">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- Clipboard Notification Toast -->
+  <div class="copy-toast" id="copy-toast" role="status" aria-live="polite">
+    E-posta adresi panoya kopyalandı.
+  </div>
+
+  <script src="main.js"></script>
 </body>
 </html>
