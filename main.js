@@ -1,10 +1,10 @@
 /* ==========================================================================
    SAMET OYMAK — PORTFOLIO INTERACTIVE ENGINE (2026)
    Features:
+   - 3-Mode Interactive Engineering Lab Stage (NeuroVision V1 Phosphene, EV Pareto, 22K+ A* Graph)
    - Bespoke Canvas2D Topographic Silk Ribbon Ambient Background
-   - Complete Bilingual (TR / EN) Localization System
-   - Dark / Light Editorial Theme Persistence
-   - Filterable Project Showcase + Case-Study & Technical Note Reader Modal
+   - Complete Bilingual (TR / EN) Localization System across all 7 GitHub Projects
+   - Dark / Light Editorial Theme Persistence + Accessible Case-Study Reader Modal
    ========================================================================== */
 
 (() => {
@@ -15,7 +15,7 @@
      ------------------------------------------------------------------------ */
   const i18n = {
     tr: {
-      pageTitle: 'Samet Oymak — AI Developer & Bilgisayar Mühendisliği',
+      pageTitle: 'Samet Oymak — AI, NLP, Neurotechnology & Bilgisayar Mühendisliği',
       nav: {
         projects: 'Projeler',
         stack: 'Yetkinlikler',
@@ -26,23 +26,22 @@
       hero: {
         mastheadLeft: 'İSTANBUL MEDENİYET ÜNİVERSİTESİ • BİLGİSAYAR MÜHENDİSLİĞİ (3. SINIF • GNO 3.22)',
         mastheadRight: 'STAJ & AR-GE İŞ BİRLİKLERİNE AÇIK',
-        domains: 'YAPAY ZEKA AJANLARI • NÜMERİK OPTİMİZASYON • FULL-STACK',
+        domains: 'YAPAY GÖRME & NLP • NÜMERİK OPTİMİZASYON • FULL-STACK',
         greeting: 'Merhaba, ben',
-        lead: 'Yerel ve bulut tabanlı dil modellerini birleştiren çoklu ajan sistemleri, diferansiyel denklem tabanlı optimizasyon motorları ve gerçek zamanlı harita/mobil uygulamalar geliştiriyorum.',
+        lead: '3B yapay görme ve kortikal fosfen simülasyonları, Türkçe Transformer (BERTurk) dil modelleri, nümerik optimizasyon motorları ve gerçek zamanlı harita/mobil platformlar geliştiriyorum.',
         ctaPrimary: 'Seçili Çalışmalar',
         ctaSecondary: 'İletişime Geç',
         liveLabel: 'Canlı Sistemler:',
-        quickRoute: 'Akıllı Rota App',
-        quickEv: 'EV Batarya Colab',
+        quickRoute: 'İstanbul A* Rota',
         labInspect: 'Mimariyi Gör →'
       },
       projects: {
         eyebrow: '01 // SEÇİLİ ÇALIŞMALAR',
-        title: 'Öne Çıkan Mühendislik Projeleri',
-        subtitle: 'Çoklu ajan yapay zeka asistanlarından nümerik batarya optimizasyonuna ve gerçek zamanlı harita destekli sosyal platformlara uzanan güncel çalışmalarım.',
-        filterAll: 'Tümü (6)',
-        filterAi: 'Yapay Zeka & Ajanlar',
-        filterFullstack: 'Web & Mobil',
+        title: 'Öne Çıkan Mühendislik & Ar-Ge Projeleri',
+        subtitle: '3B nöro-görme simülasyonlarından Türkçe Transformer kıyaslamalarına, nümerik batarya optimizasyonuna ve gerçek zamanlı harita platformlarına uzanan açık kaynak projelerim.',
+        filterAll: 'Tümü (7)',
+        filterAi: 'Yapay Zeka, Görü & NLP',
+        filterFullstack: 'Web, 3B & Mobil',
         filterAlgo: 'Algoritma & Optimizasyon',
         liveDemo: 'Canlı Uygulama',
         openColab: 'Colab Defteri',
@@ -53,22 +52,22 @@
       stack: {
         eyebrow: '02 // TEKNİK YETKİNLİKLER',
         title: 'Teknoloji Yığını & Çalışma Alanları',
-        subtitle: 'Bilgisayar bilimi temellerini modern yapay zeka modelleri, bilimsel hesaplama araçları ve ölçeklenebilir uygulama mimarileriyle birleştiriyorum.',
-        col1Title: 'Yapay Zeka & Ajanlar',
-        col1Desc: 'Yerel ve bulut modelleriyle otonom görev yürütme ve görü sistemleri.',
-        col2Title: 'Yazılım, Web & Mobil',
-        col2Desc: 'Uçtan uca çapraz platform mobil uygulamalar ve gerçek zamanlı web servisleri.',
-        col3Title: 'Algoritma & Nümerik',
-        col3Desc: 'Matematiksel modelleme, diferansiyel denklemler ve çizge optimizasyonu.',
-        col4Title: 'Donanım & Altyapı',
-        col4Desc: 'Gömülü sistem haberleşmesi, coğrafi veri işleme ve sürekli entegrasyon.'
+        subtitle: 'Derin öğrenme, Türkçe doğal dil işleme ve matematiksel optimizasyon altyapısını yüksek etkileşimli 3B/web ve mobil ürünlerle birleştiriyorum.',
+        col1Title: 'Doğal Dil İşleme & LLM',
+        col1Desc: 'Türkçe dilbilimsel çözümleme, Transformer ince ayarı ve sesli AI sistemleri.',
+        col2Title: 'Bilgisayarlı Görü & 3B',
+        col2Desc: 'Gerçek zamanlı nesne/derinlik algılama, 3B sahne modelleme ve fosfen simülasyonu.',
+        col3Title: 'Algoritma & Optimizasyon',
+        col3Desc: 'Büyük ölçekli çizge arama, diferansiyel denklemler ve çok amaçlı optimizasyon.',
+        col4Title: 'Yazılım, Web & Mobil',
+        col4Desc: 'Harita tabanlı gerçek zamanlı sosyal platformlar ve çapraz platform uygulamalar.'
       },
       about: {
         eyebrow: '03 // PROFİL & YAKLAŞIM',
         title: 'Mühendislik Yaklaşımım',
-        p1: '<strong>İstanbul Medeniyet Üniversitesi Bilgisayar Mühendisliği</strong> 3. sınıf öğrencisiyim. Teorik bilgisayar bilimi ve matematiksel optimizasyon temellerini, doğrudan kullanılabilen gerçek dünya yazılımlarına dönüştürmeye odaklanıyorum.',
-        p2: 'Çalışmalarımda özellikle <strong>yerel büyük dil modelleri (Ollama, DeepSeek, Qwen Coder)</strong> ile bulut tabanlı ajan sistemlerini birleştiren otonom asistanlar, <strong>diferansiyel denklem tabanlı enerji optimizasyonu</strong> ve gerçek zamanlı <strong>harita/konum tabanlı sosyal platformlar</strong> üzerinde derinleşiyorum.',
-        p3: 'Yazılımı yalnızca ekran üzerinde çalışan kod olarak değil; MQTT ve ESP32 aracılığıyla fiziksel dünyayla etkileşime giren, ölçülebilir performans üreten bütüncül bir mühendislik disiplini olarak ele alıyorum.',
+        p1: '<strong>İstanbul Medeniyet Üniversitesi Bilgisayar Mühendisliği</strong> 3. sınıf öğrencisiyim. Derin öğrenme, doğal dil işleme ve matematiksel optimizasyon araştırmalarını doğrudan tarayıcıda veya mobilde deneyimlenebilen gerçek dünya sistemlerine dönüştürmeye odaklanıyorum.',
+        p2: 'Güncel çalışmalarımda görme engelli bireyler için ortak 3B sahne modeli ve kortikal fosfen kodlamasını birleştiren <strong>NeuroVision</strong> mimarisi, veri sızıntısından arındırılmış <strong>Türkçe Transformer (BERTurk / XLM-RoBERTa)</strong> kıyaslamaları ve <strong>22.000+ duraklı A* ulaşım optimizasyonu</strong> üzerinde derinleşiyorum.',
+        p3: 'Her projede tekrarlanabilir deney düzenekleri kurmayı, algoritmik karmaşıklığı ölçmeyi ve karmaşık modelleri sezgisel arayüzlerle sunmayı temel mühendislik ilkesi olarak benimsiyorum.',
         langTr: 'Türkçe',
         langTrLevel: 'ANA DİL',
         langEn: 'İngilizce',
@@ -79,24 +78,24 @@
         title: 'Akademik Geçmiş',
         item1Period: '2024 — DEVAM EDİYOR • İSTANBUL',
         item1Title: 'Bilgisayar Mühendisliği Lisans (3. Sınıf)',
-        item1Detail: 'Veri Yapıları ve Algoritmalar, Nesne Yönelimli Programlama, Nümerik Analiz, Derin Öğrenme, Görüntü İşleme ve Mobil Uygulama Geliştirme odaklı lisans eğitimi.',
+        item1Detail: 'Veri Yapıları ve Algoritmalar, Doğal Dil İşleme, Nümerik Analiz, Derin Öğrenme, Bilgisayarlı Görü ve Mobil Uygulama Geliştirme odaklı lisans eğitimi.',
         item2Period: 'MAYIS 2026 • SERTİFİKA',
         item2Title: 'Python ile Makine Öğrenmesi',
         item2Detail: 'Veri ön işleme, özellik mühendisliği, denetimli/denetimsiz öğrenme modelleri ve model doğrulama teknikleri üzerine uygulamalı uzmanlık eğitimi.',
         item3Period: '2025 — 2026 • ARAŞTIRMA & AÇIK KAYNAK',
-        item3Title: 'Bağımsız AI Ajanları & Ürün Geliştirme',
-        item3Detail: 'F.R.I.D.A.Y. NEXUS çoklu ajan sistemi, Stanford/NASA veri setleriyle EV batarya şarj optimizasyonu ve Toplan & Oyna canlı PWA/Flutter platformunun geliştirilmesi.'
+        item3Title: 'Yapay Görme, Türkçe NLP & Ürün Geliştirme',
+        item3Detail: 'NeuroVision 3B yapay görme simülatörü, BERTurk duygu analizi ve uçtan uca Türkçe NLP hattı, EV batarya şarj optimizasyonu ve Toplan & Oyna canlı PWA/Flutter platformu.'
       },
       notes: {
         eyebrow: '04 // MÜHENDİSLİK NOTLARI',
         title: 'Teknik Yazılar & Araştırma Notları',
-        subtitle: 'Geliştirdiğim projelerde karşılaştığım algoritmik problemler, mimari kararlar ve optimizasyon bulguları üzerine teknik notlar.',
+        subtitle: 'Geliştirdiğim projelerde karşılaştığım algoritmik problemler, deney tasarımı kararları ve optimizasyon bulguları üzerine teknik notlar.',
         readArticle: 'Yazıyı Oku →'
       },
       contact: {
         eyebrow: '05 // İLETİŞİM',
         title: 'Birlikte yeni bir sistem inşa edelim.',
-        desc: 'Staj olanakları, açık kaynak iş birlikleri, yapay zeka projeleri veya teknik fikir alışverişi için bana doğrudan e-posta ya da LinkedIn üzerinden ulaşabilirsiniz.',
+        desc: 'Staj olanakları, açık kaynak Ar-Ge iş birlikleri, yapay zeka projeleri veya teknik fikir alışverişi için bana doğrudan e-posta ya da LinkedIn üzerinden ulaşabilirsiniz.',
         sendEmail: 'E-posta Gönder',
         copiedToast: 'E-posta adresi panoya kopyalandı: sametoymak123@gmail.com'
       },
@@ -106,7 +105,7 @@
     },
 
     en: {
-      pageTitle: 'Samet Oymak — AI Developer & Computer Engineering',
+      pageTitle: 'Samet Oymak — AI Vision, Turkish NLP & Computer Engineering',
       nav: {
         projects: 'Projects',
         stack: 'Capabilities',
@@ -117,23 +116,22 @@
       hero: {
         mastheadLeft: 'ISTANBUL MEDENIYET UNIVERSITY • COMPUTER ENGINEERING (3RD YEAR • GPA 3.22)',
         mastheadRight: 'OPEN FOR R&D & ENGINEERING INTERNSHIPS',
-        domains: 'AI AGENTS • NUMERICAL OPTIMIZATION • FULL-STACK',
+        domains: 'ARTIFICIAL VISION & NLP • NUMERICAL OPTIMIZATION • FULL-STACK',
         greeting: 'Hello, I\'m',
-        lead: 'I design multi-agent architectures uniting local and cloud LLMs, ODE-based numerical optimization engines, and real-time geospatial web & mobile applications.',
+        lead: 'I build 3D artificial vision & cortical phosphene simulations, Turkish Transformer (BERTurk) NLP benchmarks, numerical optimization engines, and real-time geospatial platforms.',
         ctaPrimary: 'Selected Work',
         ctaSecondary: 'Get in Touch',
         liveLabel: 'Live Systems:',
-        quickRoute: 'Smart Route App',
-        quickEv: 'EV Battery Colab',
+        quickRoute: 'Istanbul A* Route',
         labInspect: 'Inspect System →'
       },
       projects: {
         eyebrow: '01 // SELECTED WORK',
-        title: 'Featured Engineering Projects',
-        subtitle: 'Recent systems spanning multi-agent AI assistants, numerical EV battery optimization, and real-time geospatial social platforms.',
-        filterAll: 'All (6)',
-        filterAi: 'AI & Agents',
-        filterFullstack: 'Web & Mobile',
+        title: 'Featured Engineering & R&D Projects',
+        subtitle: 'Open-source systems spanning 3D neuro-vision prosthetics simulation, leakage-free Turkish Transformer benchmarks, numerical battery optimization, and live geospatial apps.',
+        filterAll: 'All (7)',
+        filterAi: 'AI, Vision & NLP',
+        filterFullstack: 'Web, 3D & Mobile',
         filterAlgo: 'Algorithms & Optimization',
         liveDemo: 'Live App',
         openColab: 'Open in Colab',
@@ -144,22 +142,22 @@
       stack: {
         eyebrow: '02 // CAPABILITIES',
         title: 'Technical Stack & Domains',
-        subtitle: 'Combining core computer science fundamentals with modern machine learning frameworks, numerical solvers, and scalable product engineering.',
-        col1Title: 'AI & Autonomous Agents',
-        col1Desc: 'Autonomous task execution and computer vision with local & cloud models.',
-        col2Title: 'Software, Web & Mobile',
-        col2Desc: 'Cross-platform mobile apps and real-time full-stack web applications.',
+        subtitle: 'Bridging deep learning, Turkish natural language processing, and numerical optimization with interactive 3D/web and mobile product engineering.',
+        col1Title: 'NLP & Transformers',
+        col1Desc: 'Turkish morphological/dependency analysis, Transformer fine-tuning, and speech AI.',
+        col2Title: 'Computer Vision & 3D',
+        col2Desc: 'Real-time object/depth perception, 3D scene modeling, and V1 phosphene encoding.',
         col3Title: 'Algorithms & Numerical',
-        col3Desc: 'Mathematical modeling, ODE solvers, and multi-criteria graph search.',
-        col4Title: 'IoT & Infrastructure',
-        col4Desc: 'Embedded telemetry, geospatial pipelines, and automated CI/CD.'
+        col3Desc: 'Large-scale multimodal A* search, ODE solvers, and multi-objective optimization.',
+        col4Title: 'Software, Web & Mobile',
+        col4Desc: 'Real-time geospatial social platforms and cross-platform mobile apps.'
       },
       about: {
         eyebrow: '03 // PROFILE & PHILOSOPHY',
         title: 'Engineering Approach',
-        p1: 'I am a 3rd-year <strong>Computer Engineering student at Istanbul Medeniyet University</strong> (GPA: 3.22 / 4.00). My work centers on translating rigorous algorithmic and mathematical foundations into reliable, user-facing software.',
-        p2: 'I specialize in <strong>autonomous multi-agent assistants</strong> orchestrating local LLMs (Ollama, DeepSeek, Qwen Coder) with cloud APIs, <strong>ODE-based numerical optimization</strong>, and <strong>real-time geospatial web & Flutter platforms</strong>.',
-        p3: 'Beyond pure software, I enjoy bridging digital intelligence with physical hardware through MQTT protocols and ESP32/Arduino microcontrollers.',
+        p1: 'I am a 3rd-year <strong>Computer Engineering student at Istanbul Medeniyet University</strong> (GPA: 3.22 / 4.00). My work focuses on turning deep learning, NLP, and mathematical optimization research into interactive, deployable systems.',
+        p2: 'Recently, I designed <strong>NeuroVision</strong> (a dual-channel smart-glasses &amp; 96-electrode V1 cortical phosphene simulator), leakage-free <strong>Turkish Transformer benchmarks (BERTurk, DistilBERTurk, XLM-RoBERTa)</strong>, and an <strong>A* multimodal transit planner across 22,000+ Istanbul stops</strong>.',
+        p3: 'Across every repository, I prioritize reproducible experimental pipelines, measurable algorithmic efficiency, and clear interactive interfaces.',
         langTr: 'Turkish',
         langTrLevel: 'NATIVE',
         langEn: 'English',
@@ -170,24 +168,24 @@
         title: 'Academic Background',
         item1Period: '2024 — PRESENT • ISTANBUL',
         item1Title: 'B.Sc. in Computer Engineering (3rd Year)',
-        item1Detail: 'Coursework focused on Data Structures & Algorithms, Object-Oriented Programming, Numerical Analysis, Deep Learning, Computer Vision, and Mobile Development.',
+        item1Detail: 'Coursework focused on Data Structures & Algorithms, Natural Language Processing, Numerical Analysis, Deep Learning, Computer Vision, and Mobile Development.',
         item2Period: 'MAY 2026 • CERTIFICATION',
         item2Title: 'Machine Learning with Python',
         item2Detail: 'Applied training covering data preprocessing, feature engineering, supervised/unsupervised learning models, and validation pipelines.',
         item3Period: '2025 — 2026 • RESEARCH & OPEN SOURCE',
-        item3Title: 'Autonomous AI Systems & Product Engineering',
-        item3Detail: 'Developed F.R.I.D.A.Y. NEXUS multi-agent OS assistant, EV lithium-ion charging optimization on NASA/Stanford datasets, and Toplan & Oyna live PWA/Flutter platform.'
+        item3Title: 'Artificial Vision, Turkish NLP & Product Engineering',
+        item3Detail: 'Built NeuroVision 3D cortical vision simulator, BERTurk sentiment benchmark & Turkish NLP pipeline, EV battery optimization, and Toplan & Oyna live PWA/Flutter platform.'
       },
       notes: {
         eyebrow: '04 // ENGINEERING NOTES',
         title: 'Technical Notes & Case Insights',
-        subtitle: 'Selected write-ups on algorithmic trade-offs, multi-agent orchestration, and numerical modeling from my recent builds.',
+        subtitle: 'Selected write-ups on cortical visual encoding, leakage-free Transformer evaluation, and multimodal A* graph pruning.',
         readArticle: 'Read Note →'
       },
       contact: {
         eyebrow: '05 // CONTACT',
         title: 'Let\'s build something meaningful together.',
-        desc: 'Feel free to reach out via email or LinkedIn for software/AI engineering internships, open-source collaborations, or technical discussions.',
+        desc: 'Feel free to reach out via email or LinkedIn for AI/software engineering internships, R&D collaborations, or technical discussions.',
         sendEmail: 'Send Email',
         copiedToast: 'Email copied to clipboard: sametoymak123@gmail.com'
       },
@@ -198,96 +196,214 @@
   };
 
   /* ------------------------------------------------------------------------
-     2. AUTHENTIC 2026 PROJECTS DATA
+     2. ALL 7 ACTIVE GITHUB PROJECTS DATA (100% VERIFIED LIVE LINKS)
      ------------------------------------------------------------------------ */
   const projectsData = [
     {
-      id: 'topla',
+      id: 'neurovision',
       index: '01 / 2026',
-      categories: ['fullstack'],
+      categories: ['ai', 'fullstack'],
       liveType: 'app',
-      liveUrl: 'https://sametoymak99.github.io/TOPLA/',
-      repoUrl: 'https://github.com/Sametoymak99/TOPLA',
-      tags: ['Flutter', 'PWA', 'Supabase', 'PostGIS', 'OpenStreetMap', 'GitHub Actions'],
+      liveUrl: 'https://sametoymak99.github.io/NeuroVision/',
+      repoUrl: 'https://github.com/Sametoymak99/NeuroVision',
+      tags: ['3D Simülasyon', 'PyTorch', 'YOLOv8/11', 'Depth & Optical Flow', '96-Ch V1 Fosfen', 'Web Speech AI'],
       tr: {
-        badge: 'CANLI PWA & FLUTTER',
-        title: 'Toplan & Oyna (TOPLA)',
-        summary: 'Spor müsabakaları, kutu oyunu buluşmaları ve e-spor etkinliklerini gerçek zamanlı sokak haritası, otomatik takım dengeleme ve Elo ligiyle organize eden sosyal platform.',
-        highlight: 'Gerçek zamanlı Supabase + GPS mesafe sıralamalı OpenStreetMap + 2D saha dizilişi',
-        kicker: '01 // FULL-STACK SOSYAL & KONUM TABANLI PLATFORM',
+        badge: 'CANLI 3B SİMÜLASYON',
+        title: 'NeuroVision — Akıllı Gözlük & V1 Yapay Görme Sistemi',
+        summary: 'Görme engelli bireyler için ortak 3B sahne modeli üzerinden 96-kanallı görsel korteks (V1) fosfen kodlaması ile proaktif sesli yapay zekâ asistanını birleştiren bütünleşik Ar-Ge platformu.',
+        highlight: '360° X-Ray 3B Kafa & V1 Korteks Sahnesi + Gerçek Kamera Fosfen Stüdyosu',
+        kicker: '01 // NÖROTEKNOLOJİ, 3B GÖRÜ & YARDIMCI YAPAY ZEKA',
         details: `
-          <p><strong>Toplan &amp; Oyna</strong>, çevrelerindeki halı saha, basketbol, tenis, kutu oyunu ve e-spor etkinliklerini tek platformdan organize etmek ve eksik oyuncuları kaos yaşamadan tamamlamak için tasarlanmış uçtan uca bir <strong>Flutter</strong> ve <strong>Web PWA</strong> ürünüdür.</p>
-          <h4>Öne Çıkan Mühendislik Özellikleri</h4>
+          <p><strong>NeuroVision</strong>, akıllı gözlük kamerasından gelen görüntüyü tek bir <strong>Ortak 3B Sahne Modeli</strong> üzerinde işleyerek eşzamanlı iki algı kanalına aktaran özgün bir yapay görme ve yardımcı teknoloji projesidir.</p>
+          <h4>Çift Kanallı Mimari &amp; İnteraktif Stüdyo</h4>
           <ul>
-            <li><strong>Gerçek Sokak Haritası (Leaflet + OpenStreetMap + GPS):</strong> Boş kontenjanlı etkinlik pinleri ve anlık kullanıcı konumuna göre mesafe sıralaması.</li>
-            <li><strong>Görsel 2D Saha Dizilişi &amp; Otomatik Dengeleme:</strong> Futbol ve basketbol kadrolarında güven puanına göre tek tıkla dengeli A/B takımı oluşturma.</li>
-            <li><strong>Elo Ligi, QR Yoklama &amp; Güven Puanı:</strong> Sahada QR check-in, maç sonu yoklama (<em>Geldi +2 / Gelmedi −15</em>) ve MVP oylaması.</li>
-            <li><strong>KVKK Uyumlu Ödeme &amp; Gerçek Zamanlı Sohbet:</strong> Kadro dışına maskelenmiş IBAN paylaşımı, kişi başı masraf bölüştürücü, dekont onayı ve sadece onaylı kadroya açık Supabase Realtime sohbet odası.</li>
+            <li><strong>Kanal 1 — Neural Encoder &amp; 96-Kanal V1 Fosfen Simülasyonu:</strong> Nesne sınırları, monoküler/stereo derinlik ve hareket vektörlerini (Optical Flow) önem skoruna göre süzerek görsel korteks elektrot matrisine uygun fosfen örüntülerine dönüştürür.</li>
+            <li><strong>Kanal 2 — İşitsel AI Asistanı:</strong> Aynı sahne modelinden çarpışma süresi (<code>TTC</code>) tehlike uyarıları, reçete/belge okuma (OCR) ve Türkçe sesli yönlendirme üretir.</li>
+            <li><strong>Canlı Web Simülatörü:</strong> 360° döndürülebilir X-Ray anatomik 3B kafa modeli, sürüklenebilir mutfak/sokak/SLAM senaryoları ve bilgisayar kamerasından gerçek zamanlı fosfen üretimi içerir.</li>
           </ul>
         `
       },
       en: {
-        badge: 'LIVE PWA & FLUTTER',
-        title: 'Toplan & Oyna (TOPLA)',
-        summary: 'Social & competitive event organization platform featuring live OpenStreetMap geospatial discovery, 2D pitch formation balancing, Elo leagues, and QR attendance.',
-        highlight: 'Supabase Realtime + PostGIS / GPS OpenStreetMap + Automated CI/CD PWA',
-        kicker: '01 // FULL-STACK GEOSPATIAL & SOCIAL PLATFORM',
+        badge: 'LIVE 3D SIMULATION',
+        title: 'NeuroVision — Smart Glasses & Cortical Vision Simulator',
+        summary: 'Assistive neurotechnology R&D platform unifying a shared 3D scene model, 96-channel V1 visual cortex phosphene encoding, and a proactive voice AI assistant.',
+        highlight: '360° X-Ray 3D Cortex Rig + Live Webcam Phosphene & SLAM Simulation Studio',
+        kicker: '01 // NEUROTECHNOLOGY, 3D VISION & ASSISTIVE AI',
         details: `
-          <p><strong>Toplan &amp; Oyna</strong> is an end-to-end <strong>Flutter</strong> and mobile-first <strong>Progressive Web App (PWA)</strong> built to organize local football, basketball, tennis, board-game, and esports matches without coordination chaos.</p>
-          <h4>Key Architectural Highlights</h4>
+          <p><strong>NeuroVision</strong> bridges smart-glasses computer vision with cortical visual prosthesis research by feeding a single <strong>Shared 3D Scene Model</strong> into two synchronized perceptual channels.</p>
+          <h4>Dual-Channel Architecture &amp; Live Web Studio</h4>
           <ul>
-            <li><strong>Geospatial Discovery (OpenStreetMap + GPS):</strong> Interactive map pins showing open roster slots sorted by real-time GPS proximity and SOS urgent player alerts.</li>
-            <li><strong>Interactive 2D Pitch Lineup &amp; Auto-Balancing:</strong> Drag-ready A/B squad visualization with 1-click team balancing powered by player reliability &amp; Elo ratings.</li>
-            <li><strong>QR Check-In, Trust Score &amp; Elo League:</strong> On-field QR attendance verification, MVP voting, and recurring weekly match generation.</li>
-            <li><strong>Privacy-First Expense Splitting &amp; Realtime Chat:</strong> Masked IBAN sharing, receipt verification for captains, and Supabase Realtime squad chat protected by Row-Level Security (RLS).</li>
+            <li><strong>Channel 1 — Neural Encoder &amp; 96-Electrode V1 Phosphene Simulation:</strong> Extracts semantic salience, depth, and optical flow vectors to synthesize biologically grounded cortical stimulation patterns.</li>
+            <li><strong>Channel 2 — Proactive Auditory AI Assistant:</strong> Delivers time-to-collision (<code>TTC</code>) street hazard alerts, prescription OCR reading, and natural Turkish voice guidance.</li>
+            <li><strong>Interactive Browser Simulator:</strong> Includes a 360° X-Ray anatomical 3D head/glasses rig, interactive object-finding &amp; 3D SLAM scenarios, and live webcam phosphene rendering.</li>
           </ul>
         `
       }
     },
     {
-      id: 'friday-nexus',
+      id: 'turkish-sentiment',
       index: '02 / 2026',
       categories: ['ai'],
-      liveType: null,
-      liveUrl: null,
-      repoUrl: 'https://github.com/Sametoymak99/friday-coder-project',
-      tags: ['Python', 'Ollama', 'DeepSeek & Qwen', 'Gemini API', 'MQTT', 'ESP32'],
+      liveType: 'colab',
+      liveUrl: 'https://colab.research.google.com/github/Sametoymak99/turkish-sentiment-benchmark/blob/main/notebooks/duygu_analizi_model_karsilastirma.ipynb',
+      repoUrl: 'https://github.com/Sametoymak99/turkish-sentiment-benchmark',
+      tags: ['PyTorch', 'BERTurk', 'DistilBERTurk', 'XLM-RoBERTa', 'Hugging Face', 'Turkish NLP'],
       tr: {
-        badge: 'ÇOKLU AJAN + IOT',
-        title: 'F.R.I.D.A.Y. NEXUS — Multi-Agent AI OS',
-        summary: 'Yerel LLM\'ler (Ollama) ile bulut modellerini (Gemini API) birleştiren; otonom kod üretimi, sistem kontrolü ve MQTT/ESP32 akıllı donanım yönetimi sunan çoklu ajan asistanı.',
-        highlight: 'Yerel DeepSeek/Qwen Coder + Sesli Etkileşim + ESP32/Arduino Donanım Köprüsü',
-        kicker: '02 // OTONOM ÇOKLU AJAN YAPAY ZEKA SİSTEMİ',
+        badge: 'COLAB DENEY DÜZENEĞİ',
+        title: 'Turkish Sentiment Transformer Benchmark',
+        summary: 'Türkçe e-ticaret ürün yorumlarında BERTurk, DistilBERTurk ve XLM-RoBERTa modellerini veri sızıntısından (data leakage) arındırılmış ortak deney düzeneğinde karşılaştıran çalışma.',
+        highlight: 'BOUN TabiLab Veri Seti • BERTurk %85.25 Macro-F1 vs DistilBERTurk 2x Hız',
+        kicker: '02 // TRANSFORMER KIYASLAMASI & TÜRKÇE DUYGU ANALİZİ',
         details: `
-          <p><strong>F.R.I.D.A.Y. NEXUS</strong>, yalnızca metin yanıtları üreten bir sohbet botu yerine işletim sistemi, geliştirme ortamı ve fiziksel IoT donanımları üzerinde doğrudan görev yürütebilen çoklu ajanlı bir yapay zeka katmanıdır.</p>
-          <h4>Sistem Yetenekleri &amp; Mimari</h4>
+          <p>BOUN TabiLab <em>Turkish Product Reviews</em> veri seti üzerinde Türkçe odaklı, damıtılmış (distilled) ve çok dilli önceden eğitilmiş Transformer encoder mimarilerini adil ve tekrarlanabilir koşullarda kıyaslar.</p>
+          <h4>Deney Tasarımı &amp; Bulgular</h4>
           <ul>
-            <li><strong>Hibrit LLM Orkestrasyonu:</strong> Gizlilik ve çevrimdışı hız gerektiren görevlerde Ollama üzerinden yerel modelleri, karmaşık muhakeme ve sesli etkileşimde Gemini API altyapısını kullanır.</li>
-            <li><strong>Otonom Yazılım Ajanı:</strong> Dosya sistemi okuma/yazma, kod üretimi, birim testlerini otomatik çalıştırma (<code>run_tests</code>) ve GitHub branch/push otomasyonu gerçekleştirir.</li>
-            <li><strong>Fiziksel Dünya &amp; IoT Kontrolü:</strong> MQTT protokolü ve seri haberleşme üzerinden ESP32 / Arduino tabanlı aydınlatma, röle ve sensör düğümlerini yönetir.</li>
+            <li><strong>Veri Sızıntısı Kontrolü:</strong> <code>train</code>, <code>validation</code> ve <code>test</code> ayrımları korunarak bölümler arası birebir metin tekrarları temizlenmiş, sabit tohum (<code>seed=42</code>) ve dengeli örnekleme uygulanmıştır.</li>
+            <li><strong>Ölçülen Performans:</strong> <strong>BERTurk</strong> (<code>110.6M</code>) <strong>0.8525 Macro-F1</strong> ile en yüksek doğruluğa ulaşırken, <strong>XLM-RoBERTa</strong> (<code>278M</code>) <strong>0.8324 Macro-F1</strong> elde etmiş; <strong>DistilBERTurk</strong> (<code>68.1M</code>) ise eğitim süresini yarıya indirmiştir (5.5 dk).</li>
           </ul>
         `
       },
       en: {
-        badge: 'MULTI-AGENT + IOT',
-        title: 'F.R.I.D.A.Y. NEXUS — Multi-Agent AI OS',
-        summary: 'Autonomous multi-agent assistant orchestrating local LLMs (Ollama: DeepSeek, Qwen Coder) and Gemini API for code execution, OS automation, and MQTT/ESP32 hardware control.',
-        highlight: 'Hybrid Local/Cloud LLM Routing + Autonomous Coding + ESP32 IoT Bridge',
-        kicker: '02 // AUTONOMOUS MULTI-AGENT AI SYSTEM',
+        badge: 'REPRODUCIBLE COLAB',
+        title: 'Turkish Sentiment Transformer Benchmark',
+        summary: 'Leakage-free benchmark comparing monolingual, distilled, and multilingual Transformer encoders (BERTurk, DistilBERTurk, XLM-RoBERTa) on Turkish product review sentiment.',
+        highlight: 'BOUN TabiLab Dataset • BERTurk 85.25% Macro-F1 • 2x Faster DistilBERTurk',
+        kicker: '02 // TRANSFORMER BENCHMARKING & TURKISH NLP',
         details: `
-          <p><strong>F.R.I.D.A.Y. NEXUS</strong> is a multi-agent AI operating layer engineered to plan and execute real tasks across desktop environments, developer workflows, and physical IoT microcontrollers.</p>
-          <h4>System Architecture &amp; Capabilities</h4>
+          <p>Evaluates monolingual Turkish, knowledge-distilled, and multilingual Transformer encoders under identical hyperparameters (<code>seed=42</code>) on deduplicated splits of the BOUN TabiLab Turkish Product Reviews corpus.</p>
+          <h4>Experimental Rigor &amp; Results</h4>
           <ul>
-            <li><strong>Hybrid LLM Orchestration:</strong> Combines local Ollama inference (DeepSeek &amp; Qwen Coder) for low-latency code synthesis with Gemini API voice and reasoning pipelines.</li>
-            <li><strong>Autonomous Developer Tooling:</strong> Reads/edits project files, executes Python code, runs automated unit test suites, and manages GitHub branches/commits.</li>
-            <li><strong>MQTT &amp; Embedded Hardware Integration:</strong> Controls ESP32 and Arduino smart-home relays, sensors, and desktop telemetry through structured tool calls.</li>
+            <li><strong>Zero Data Leakage:</strong> Strict intra-split and cross-split exact-match deduplication across train, validation, and test partitions.</li>
+            <li><strong>Accuracy vs. Latency Trade-Off:</strong> <strong>BERTurk</strong> (<code>110.6M</code>) leads at <strong>0.8525 Macro-F1</strong>, outperforming 2.5x larger <strong>XLM-RoBERTa</strong> (<code>0.8324</code>), while <strong>DistilBERTurk</strong> cuts fine-tuning time in half.</li>
+          </ul>
+        `
+      }
+    },
+    {
+      id: 'smart-city-route',
+      index: '03 / 2026',
+      categories: ['algo', 'fullstack'],
+      liveType: 'app',
+      liveUrl: 'https://akilli-eh-r-rota-planlayici-vweyvngll2u9pcrtthfxet.streamlit.app/',
+      repoUrl: 'https://github.com/Sametoymak99/AKILLI-EH-R-ROTA-PLANLAYICI',
+      tags: ['Python', 'A* & Pruning', 'Streamlit', 'Folium', 'GeoJSON', 'İstanbulkart Motoru'],
+      tr: {
+        badge: 'CANLI STREAMLIT APP',
+        title: 'İstanbul Çok Modlu Akıllı Rota Planlayıcı',
+        summary: 'Metro, Marmaray, Metrobüs, İETT ve Vapur hatlarını kapsayan 22.000+ durak ve 250.000+ kenarlı çizgede A* tabanlı 3\'lü rota, İstanbulkart ücret ve CO₂ tasarruf planlayıcısı.',
+        highlight: '22.000+ Durak & 250K+ Kenar • Haversine A* + Canlı Trafik & Yol Kapatma',
+        kicker: '03 // ÇOK MODLU A* ÇİZGE MOTORU & AKILLI ŞEHİR',
+        details: `
+          <p>İstanbul toplu ulaşım ağını <strong>~22.000+ durak düğümü</strong> ve <strong>250.000+ yönlü kenar</strong> ile modelleyerek tek sorguda <em>En Hızlı</em>, <em>En Az Aktarma</em> ve <em>Dengeli</em> 3 alternatif güzergâhı eşzamanlı hesaplar.</p>
+          <h4>Algoritma &amp; Sistem Mimarisi</h4>
+          <ul>
+            <li><strong>Çok Kaynaklı A* ve Baskınlık Budaması:</strong> Haversine alt sınır sezgiseli (heuristic) ve dominance pruning ile büyük ölçekli grafikte milisaniyeler içinde arama yapar.</li>
+            <li><strong>Gerçek Hat Kesişimi (<code>frozenset</code>):</strong> Ortak koridorlarda sahte aktarma ve mükerrer ücretlendirmeyi önler; Tam, Öğrenci ve Öğretmen profillerine göre gerçekçi İstanbulkart tarifesi hesaplar.</li>
+            <li><strong>Etkileşimli Folium Harita &amp; Simülasyon:</strong> Tıkla-seç durak atama, ara durak ekleme, dinamik yol kapatma / bölgesel trafik çarpanı (1x–5x) ve CO₂ kazanım analizi sunar.</li>
+          </ul>
+        `
+      },
+      en: {
+        badge: 'LIVE STREAMLIT APP',
+        title: 'Istanbul Multimodal A* Smart Route Planner',
+        summary: 'A*-powered transit planner across 22,000+ stops and 250,000+ directed edges (Metro, Marmaray, Metrobus, IETT, Ferry) featuring Istanbulkart fare calculation and CO₂ analytics.',
+        highlight: '22,000+ Stops & 250K+ Edges • Haversine A* + Dominance Pruning + Folium',
+        kicker: '03 // MULTIMODAL A* GRAPH ENGINE & SMART MOBILITY',
+        details: `
+          <p>Models Istanbul's multimodal public transit network (~<strong>22,000+ stop nodes</strong> and <strong>250,000+ directed edges</strong> including 350m pedestrian transfers) to simultaneously compute <em>Fastest</em>, <em>Fewest-Transfer</em>, and <em>Balanced</em> routes.</p>
+          <h4>Algorithmic &amp; Product Features</h4>
+          <ul>
+            <li><strong>Multi-Source A* with Dominance Pruning:</strong> Combines admissible Haversine lower-bound heuristics with state dominance pruning and <code>frozenset</code> corridor tracking to prevent false transfers.</li>
+            <li><strong>Istanbulkart Fare &amp; Traffic Simulation:</strong> Computes tiered transfer fares (Full, Student, Teacher/60+), supports dynamic edge closures &amp; regional congestion multipliers (1x–5x), and estimates CO₂ savings.</li>
+          </ul>
+        `
+      }
+    },
+    {
+      id: 'topla',
+      index: '04 / 2026',
+      categories: ['fullstack'],
+      liveType: 'app',
+      liveUrl: 'https://sametoymak99.github.io/TOPLAN-OYNA/',
+      repoUrl: 'https://github.com/Sametoymak99/TOPLAN-OYNA',
+      tags: ['Flutter', 'PWA', 'Supabase', 'PostGIS', 'OpenStreetMap', 'GitHub Actions'],
+      tr: {
+        badge: 'CANLI PWA & FLUTTER',
+        title: 'Toplan & Oyna (TOPLAN-OYNA)',
+        summary: 'Halı saha, basketbol, tenis, kutu oyunu ve e-spor etkinliklerini gerçek sokak haritası, 2D saha dizilişi, Elo ligi ve KVKK uyumlu ödeme/yoklama takibiyle yöneten sosyal platform.',
+        highlight: 'Gerçek zamanlı Supabase + GPS mesafe sıralamalı OpenStreetMap + 2D saha dizilişi',
+        kicker: '04 // FULL-STACK SOSYAL & KONUM TABANLI PLATFORM',
+        details: `
+          <p><strong>Toplan &amp; Oyna</strong>, spor müsabakaları ve sosyal etkinliklerde eksik oyuncu bulma, kadro dengeleme, masraf bölüşümü ve yoklama süreçlerini tek merkezden yöneten canlı <strong>Web PWA</strong> ve <strong>Flutter</strong> uygulamasıdır.</p>
+          <h4>Öne Çıkan Mühendislik Özellikleri</h4>
+          <ul>
+            <li><strong>Gerçek Sokak Haritası (OpenStreetMap + GPS):</strong> Boş kontenjan pinleri, SOS acil oyuncu çağrısı ve anlık GPS mesafe sıralaması.</li>
+            <li><strong>Görsel 2D Saha Dizilişi &amp; Otomatik Dengeleme:</strong> Güven puanına göre tek tıkla dengeli A/B takımı kurma, QR check-in yoklama ve MVP oylaması.</li>
+            <li><strong>KVKK Uyumlu Ödeme &amp; Realtime Sohbet:</strong> Kadro dışına maskelenmiş IBAN, dekont onayı, 1080×1920 Story kartı üretimi ve Supabase Realtime grup sohbeti.</li>
+          </ul>
+        `
+      },
+      en: {
+        badge: 'LIVE PWA & FLUTTER',
+        title: 'Toplan & Oyna (TOPLAN-OYNA)',
+        summary: 'Social & competitive event platform for football, basketball, tennis, board games, and esports with OpenStreetMap discovery, 2D pitch balancing, Elo leagues, and QR check-in.',
+        highlight: 'Supabase Realtime + PostGIS / GPS OpenStreetMap + 2D Squad Balancing',
+        kicker: '04 // FULL-STACK GEOSPATIAL & SOCIAL PLATFORM',
+        details: `
+          <p><strong>Toplan &amp; Oyna</strong> is a live <strong>Progressive Web App (PWA)</strong> and <strong>Flutter</strong> application built to organize local matches, fill missing player slots, and manage split payments and attendance.</p>
+          <h4>Key Architectural Highlights</h4>
+          <ul>
+            <li><strong>Geospatial Map Discovery:</strong> Live OpenStreetMap pins with GPS distance sorting and urgent SOS player alerts.</li>
+            <li><strong>2D Pitch Lineup &amp; Elo Rating:</strong> Interactive A/B squad formation with 1-click team balancing, QR attendance tracking, and MVP voting.</li>
+            <li><strong>Privacy-First Payments &amp; Realtime Chat:</strong> Masked IBAN sharing, receipt approval, auto-generated 1080×1920 Story share cards, and RLS-protected Supabase Realtime chat.</li>
+          </ul>
+        `
+      }
+    },
+    {
+      id: 'turkish-nlp-pipeline',
+      index: '05 / 2026',
+      categories: ['ai'],
+      liveType: 'colab',
+      liveUrl: 'https://colab.research.google.com/github/Sametoymak99/turkish-nlp-pipeline/blob/main/turkish_nlp_pipeline.ipynb',
+      repoUrl: 'https://github.com/Sametoymak99/turkish-nlp-pipeline',
+      tags: ['BERTurk', 'Stanza (UPOS/NER)', 'Word2Vec', 'TF-IDF & LinearSVC', 'Multi-Head Attention'],
+      tr: {
+        badge: 'UÇTAN UCA TÜRKÇE NLP',
+        title: 'End-to-End Turkish NLP Pipeline',
+        summary: 'TTC-4900 Türkçe haber korpusu üzerinde morfolojik/dilbilimsel çözümlemeden (Stanza), klasik vektör temsillerine (TF-IDF, Word2Vec) ve BERTurk dikkat görselleştirmesine uzanan kapsamlı hat.',
+        highlight: 'Türkçeye Özgü Ön İşleme + Stanza Dependency/NER + 768d BERTurk Gömmeleri',
+        kicker: '05 // DOĞAL DİL İŞLEME & DİLBİLİMSEL ÇÖZÜMLEME',
+        details: `
+          <p>7 kategorili <code>savasy/ttc4900</code> Türkçe haber veri seti üzerinde geleneksel istatistiksel NLP yöntemleriyle modern Transformer mimarilerini uçtan uca karşılaştıran kapsamlı araştırma hattıdır.</p>
+          <h4>7 Aşamalı İşlem Hattı</h4>
+          <ul>
+            <li><strong>Türkçe Morfoloji &amp; Stanza Analizi:</strong> <code>I→ı / İ→i</code> duyarlı normalizasyon, Stemming vs Stanza Lemmatization, UPOS etiketleme, Dependency Parsing ve eklemeli yapı kaynaklı NER hata analizi.</li>
+            <li><strong>Klasik Temsiller &amp; Sınıflandırma:</strong> BoW, TF-IDF (teorik IDF doğrulamalı) ve Gensim Skip-gram Word2Vec uzayları ile Naive Bayes, Logistic Regression ve LinearSVC kıyaslaması.</li>
+            <li><strong>BERTurk Derin İnceleme:</strong> WordPiece alt-kelime ek analizi, eş sesli kelimelerde bağlamsal gömme (contextual embedding) ayrımı ve Multi-Head Attention ağırlık haritaları.</li>
+          </ul>
+        `
+      },
+      en: {
+        badge: 'END-TO-END TURKISH NLP',
+        title: 'End-to-End Turkish NLP Pipeline',
+        summary: 'Comprehensive 7-stage Turkish NLP study on TTC-4900 spanning Stanza dependency/NER linguistics, BoW/TF-IDF/Word2Vec representations, LinearSVC, and BERTurk attention analysis.',
+        highlight: 'Agglutinative Turkish Preprocessing + Stanza Parsing + 768d BERTurk Embeddings',
+        kicker: '05 // NATURAL LANGUAGE PROCESSING & COMPUTATIONAL LINGUISTICS',
+        details: `
+          <p>Contrasts classical statistical/distributional NLP pipelines against contextual Transformer representations across the 7-class <code>savasy/ttc4900</code> Turkish news dataset.</p>
+          <h4>Pipeline Architecture</h4>
+          <ul>
+            <li><strong>Linguistic &amp; Morphological Analysis:</strong> Turkish-aware case folding (<code>I→ı, İ→i</code>), Snowball stemming vs. Stanza lemmatization, UPOS tagging, dependency parsing, and agglutinative NER error analysis.</li>
+            <li><strong>Classical Vector Spaces:</strong> Leakage-free BoW, TF-IDF, and Skip-gram Word2Vec pipelines benchmarked across MultinomialNB, Logistic Regression, and LinearSVC.</li>
+            <li><strong>BERTurk Interpretability:</strong> Subword suffix tokenization, polysemy contextual similarity experiments, and Multi-Head Attention heatmaps.</li>
           </ul>
         `
       }
     },
     {
       id: 'ev-battery',
-      index: '03 / 2026',
+      index: '06 / 2026',
       categories: ['ai', 'algo'],
       liveType: 'colab',
       liveUrl: 'https://colab.research.google.com/github/Sametoymak99/EV-Battery-Optimization/blob/main/notebooks/EV_Battery_Optimization_Full_Colab.ipynb',
@@ -298,7 +414,7 @@
         title: 'EV Batarya Çok Amaçlı Şarj Optimizasyonu',
         summary: 'Lityum-iyon bataryaların (INR21700-M50T) şarj sürecini Thevenin eşdeğer devresi ve termal ODE sistemiyle modelleyip süre, ısı kaybı ve yaşlanmayı minimize eden nümerik motor.',
         highlight: 'Stanford & NASA Veri Setleri • RK4 Çözücü • SLSQP / Adam Pareto Analizi',
-        kicker: '03 // NÜMERİK ANALİZ & ENERJİ OPTİMİZASYONU',
+        kicker: '06 // NÜMERİK ANALİZ & ENERJİ OPTİMİZASYONU',
         details: `
           <p>Elektrikli araçlarda kullanılan <strong>LG Chem INR21700-M50T</strong> hücrelerinin şarj dinamiklerini birinci dereceden Thevenin eşdeğer devresi, birleştirilmiş (lumped) termal model ve ampirik yaşlanma denklemleriyle çözen kapsamlı nümerik optimizasyon çalışmasıdır.</p>
           <h4>Matematiksel Modelleme &amp; Yöntem</h4>
@@ -314,7 +430,7 @@
         title: 'Multi-Objective EV Battery Charging Optimization',
         summary: 'Mathematical modeling and numerical optimization of lithium-ion (INR21700-M50T) charging profiles minimizing charge time, Joule heat loss, and degradation.',
         highlight: 'Stanford & NASA Datasets • Thevenin + Thermal ODEs • SLSQP & Pareto Front',
-        kicker: '03 // SCIENTIFIC COMPUTING & NUMERICAL OPTIMIZATION',
+        kicker: '06 // SCIENTIFIC COMPUTING & NUMERICAL OPTIMIZATION',
         details: `
           <p>Models the electro-thermal and aging dynamics of <strong>LG Chem INR21700-M50T</strong> lithium-ion cells using a 1st-order Thevenin equivalent circuit coupled with lumped thermal ODEs on real Stanford and NASA battery datasets.</p>
           <h4>Mathematical Pipeline &amp; Solvers</h4>
@@ -327,49 +443,8 @@
       }
     },
     {
-      id: 'smart-city-route',
-      index: '04 / 2026',
-      categories: ['algo', 'fullstack'],
-      liveType: 'app',
-      liveUrl: 'https://akilli-eh-r-rota-planlayici-vweyvngll2u9pcrtthfxet.streamlit.app/',
-      repoUrl: 'https://github.com/Sametoymak99/AKILLI-EH-R-ROTA-PLANLAYICI',
-      tags: ['Python', 'Streamlit', 'Dijkstra', 'State-Space BFS', 'GeoJSON', 'Graph Theory'],
-      tr: {
-        badge: 'CANLI STREAMLIT APP',
-        title: 'Akıllı Şehir Çok Modlu Rota Planlayıcı',
-        summary: '7.000+ duraklı gerçek GeoJSON ulaşım ağında otobüs, raylı sistem, deniz ulaşımı ve yürüme geçişlerini durum uzaylı BFS ve ağırlıklı Dijkstra ile optimize eden web uygulaması.',
-        highlight: '7.000+ Durak GeoJSON • State-Based Aktarma Sayımı • Çok Kriterli Rota',
-        kicker: '04 // ÇİZGE KURAMI & COĞRAFİ ROTA MOTORU',
-        details: `
-          <p>Büyükşehir toplu taşıma ağındaki otobüs, metro/tramvay ve deniz hatlarını tek bir çok katmanlı çizge (multimodal graph) üzerinde birleştirerek yolcular için en kısa süreli veya en az aktarmalı güzergâhı hesaplar.</p>
-          <h4>Algoritmik İyileştirmeler</h4>
-          <ul>
-            <li><strong>Durum Uzaylı BFS (<code>(node_id, transport_type)</code>):</strong> Yürüme kenarlarını sahte aktarma olarak sayma hatasını ortadan kaldırarak yalnızca gerçek araçtan-araca hat değişimlerini minimize eder.</li>
-            <li><strong>Ceza Ağırlıklı Dijkstra:</strong> Hat takibi yaparak aynı hat üzerindeki durak geçişlerini cezasız tutar, aktarma (300 sn) ve gereksiz yürüme başlangıçlarını gerçekçi ağırlıklarla dengeler.</li>
-            <li><strong>Canlı Web Arayüzü:</strong> Streamlit üzerinde interaktif durak arama ve karşılaştırmalı güzergâh analizi sunar.</li>
-          </ul>
-        `
-      },
-      en: {
-        badge: 'LIVE STREAMLIT APP',
-        title: 'Smart City Multimodal Route Planner',
-        summary: 'Multimodal transit routing engine over 7,000+ GeoJSON stops across bus, rail, maritime, and walking links using state-space BFS and transfer-aware Dijkstra.',
-        highlight: '7,000+ GeoJSON Stops • State-Space Transfer Minimization • Live Web App',
-        kicker: '04 // GRAPH ALGORITHMS & SPATIAL ROUTING ENGINE',
-        details: `
-          <p>Models an urban public transit network of over <strong>7,000+ stops</strong> across bus, rail, and ferry lines from GeoJSON spatial layers to compute fastest, fewest-transfer, and multi-criteria routes.</p>
-          <h4>Algorithmic Design</h4>
-          <ul>
-            <li><strong>State-Space BFS (<code>(node_id, transport_type)</code>):</strong> Tracks active transit modes so walking connectors facilitate transfers without falsely inflating vehicle transfer counts.</li>
-            <li><strong>Line-Aware Weighted Dijkstra:</strong> Preserves zero penalty while staying on the same transit line while applying realistic transfer (300s) and walking penalties.</li>
-            <li><strong>Interactive Deployment:</strong> Hosted live on Streamlit Cloud for instant station lookup and route breakdown.</li>
-          </ul>
-        `
-      }
-    },
-    {
       id: 'deep-learning-vision',
-      index: '05 / 2026',
+      index: '07 / 2026',
       categories: ['ai'],
       liveType: null,
       liveUrl: null,
@@ -380,7 +455,7 @@
         title: 'PyTorch & OpenCV Görüntü Tanıma Hattı',
         summary: 'PyTorch ile eğitilen yapay sinir ağı modelleri ve OpenCV görüntü ön işleme adımlarıyla gerçek dünya el yazısı rakamların tespiti, kesitlenmesi ve sınıflandırılması.',
         highlight: 'PyTorch Model Eğitimi + OpenCV Kontur/Eşikleme + Gerçek Görsel Çıkarımı',
-        kicker: '05 // DERİN ÖĞRENME & BİLGİSAYARLI GÖRÜ',
+        kicker: '07 // DERİN ÖĞRENME & BİLGİSAYARLI GÖRÜ',
         details: `
           <p>Sentetik veri seti doğruluğunun ötesine geçerek kamera veya el çizimiyle üretilmiş gerçek dünya görsellerindeki karakterleri tespit edip sınıflandıran uçtan uca bir <strong>PyTorch + OpenCV</strong> hattıdır.</p>
           <h4>Teknik Akış</h4>
@@ -395,7 +470,7 @@
         title: 'PyTorch & OpenCV Visual Recognition Pipeline',
         summary: 'End-to-end neural network training in PyTorch paired with OpenCV contour segmentation and preprocessing for real-world handwritten digit detection and inference.',
         highlight: 'PyTorch Neural Architecture + OpenCV Adaptive Segmentation + Live Inference',
-        kicker: '05 // DEEP LEARNING & COMPUTER VISION',
+        kicker: '07 // DEEP LEARNING & COMPUTER VISION',
         details: `
           <p>Bridges dataset training with real-world image capture by combining <strong>PyTorch</strong> neural network models with an <strong>OpenCV</strong> localization and normalization pipeline.</p>
           <h4>Technical Pipeline</h4>
@@ -405,142 +480,103 @@
           </ul>
         `
       }
-    },
-    {
-      id: 'dsa-eda-suite',
-      index: '06 / 2025–2026',
-      categories: ['algo'],
-      liveType: null,
-      liveUrl: null,
-      repoUrl: 'https://github.com/Sametoymak99/Data-Structures-and-Algorithm',
-      tags: ['C++', 'Java', 'Spring', 'Python', 'Pandas', 'Seaborn'],
-      tr: {
-        badge: 'TEMEL BİLİMLER & VERİ',
-        title: 'Veri Yapıları, Algoritmalar & EDA Araç Seti',
-        summary: 'C++ ve Java dillerinde bellek dostu veri yapıları implementasyonları, Spring tabanlı OOP mimari çalışmaları ve Python/Pandas keşifçi veri analizi şablonları.',
-        highlight: 'C++ Pointer Veri Yapıları • Java Spring OOP • Pandas/Seaborn Veri Analitiği',
-        kicker: '06 // ALGORİTMA TEMELLERİ & VERİ ANALİTİĞİ',
-        details: `
-          <p>Yüksek performanslı yazılım mühendisliğinin temelini oluşturan veri yapıları, nesne yönelimli tasarım prensipleri ve istatistiksel veri analizi çalışmalarını bir araya getirir.</p>
-          <h4>Kapsam</h4>
-          <ul>
-            <li><strong>C++ &amp; Java Veri Yapıları:</strong> Bağlı listeler, ağaç yapıları, sıralama ve çizge dolaşma algoritmalarının düşük seviye bellek yönetimiyle gerçeklenmesi.</li>
-            <li><strong>Keşifçi Veri Analizi (EDA):</strong><a href="https://github.com/Sametoymak99/data_analysis" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline; margin-left: 4px;">data_analysis</a> deposunda NumPy, Pandas ve Seaborn ile aykırı değer analizi ve istatistiksel görselleştirme akışları.</li>
-          </ul>
-        `
-      },
-      en: {
-        badge: 'CS FUNDAMENTALS & DATA',
-        title: 'Data Structures, Algorithms & EDA Suite',
-        summary: 'Memory-conscious C++ and Java data structure implementations, Spring OOP modular applications, and exploratory data analysis pipelines with Pandas and Seaborn.',
-        highlight: 'C++ Low-Level Structures • Java Spring OOP • Python Exploratory Data Analysis',
-        kicker: '06 // CORE COMPUTER SCIENCE & DATA ANALYTICS',
-        details: `
-          <p>Consolidates foundational implementations across low-level data structures, object-oriented backend patterns, and statistical data exploration.</p>
-          <h4>Scope</h4>
-          <ul>
-            <li><strong>C++ &amp; Java Implementations:</strong> Pointer-based linked lists, trees, sorting algorithms, and modular Java/Spring exception &amp; logging architectures.</li>
-            <li><strong>Exploratory Data Analysis:</strong> Vectorized preprocessing, outlier detection, and statistical plotting workflows in the companion <a href="https://github.com/Sametoymak99/data_analysis" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">data_analysis</a> repository.</li>
-          </ul>
-        `
-      }
     }
   ];
 
   /* ------------------------------------------------------------------------
-     3. TECHNICAL NOTES / ARTICLES DATA
+     3. TECHNICAL NOTES / ARTICLES DATA (ALIGNED WITH NEW R&D REPOS)
      ------------------------------------------------------------------------ */
   const notesData = [
     {
-      id: 'note-hybrid-agents',
+      id: 'note-neurovision',
       tr: {
-        topic: 'AI AGENTS & LLM',
-        date: 'Haziran 2026 • 4 dk',
-        title: 'Çoklu Ajan Mimarisinde Yerel LLM ve Bulut Modellerini Orkestre Etmek',
-        excerpt: 'F.R.I.D.A.Y. NEXUS projesinde Ollama (DeepSeek/Qwen Coder) ile Gemini API\'yi görev karmaşıklığı ve gecikme süresine göre birlikte çalıştırma stratejisi.',
-        kicker: 'MÜHENDİSLİK NOTU // AI AGENTS',
-        body: `
-          <p>Otonom bir kişisel asistan tasarlarken tek bir büyük dil modeline bağımlı kalmak ya yüksek API maliyeti/gecikme ya da donanım sınırları nedeniyle yetersiz muhakeme üretir. <strong>F.R.I.D.A.Y. NEXUS</strong> mimarisinde bu problemi görev bazlı hibrit yönlendirme ile çözdüm.</p>
-          <h4>1. Görev Sınıflandırma ve Yönlendirme</h4>
-          <p>Yerel dosya okuma, kod şablonu üretme veya deterministik kabuk (shell) komutları doğrudan <code>Ollama</code> üzerinde çalışan <strong>Qwen Coder / DeepSeek</strong> modellerine yönlendirilir. Böylece veri cihaz dışına çıkmaz ve çevrimdışı hız korunur.</p>
-          <h4>2. Araç Çağırma (Tool Calling) ve Donanım Köprüsü</h4>
-          <p>Çok adımlı planlama, sesli etkileşim ve belirsiz doğal dil isteklerinde ise bulut modeli devreye girerek yapılandırılmış JSON araç çağrıları üretir. Bu çağrılar aynı arayüz üzerinden hem GitHub işlemlerini hem de <code>MQTT</code> aracılığıyla <strong>ESP32</strong> sensör ve rölelerini tetikleyebilir.</p>
-        `
-      },
-      en: {
-        topic: 'AI AGENTS & LLM',
-        date: 'June 2026 • 4 min read',
-        title: 'Orchestrating Local Ollama Models and Cloud APIs in Multi-Agent Systems',
-        excerpt: 'How F.R.I.D.A.Y. NEXUS routes coding, OS automation, and ESP32 IoT tool calls between local DeepSeek/Qwen models and Gemini API.',
-        kicker: 'ENGINEERING NOTE // AI AGENTS',
-        body: `
-          <p>Relying on a single LLM provider for an autonomous desktop and hardware assistant creates an unavoidable trade-off between cloud latency/privacy and local VRAM limits. While building <strong>F.R.I.D.A.Y. NEXUS</strong>, I adopted a task-aware hybrid routing architecture.</p>
-          <h4>1. Local-First Code &amp; Shell Execution</h4>
-          <p>Routine code refactoring, local file inspection, and deterministic system commands run locally via <code>Ollama</code> using <strong>Qwen Coder</strong> and <strong>DeepSeek</strong>—keeping sensitive workspace files on-device with zero API cost.</p>
-          <h4>2. Unified Tool-Calling Across Software &amp; MQTT Hardware</h4>
-          <p>Complex multi-step reasoning and voice interactions leverage Gemini API to emit structured tool invocations, allowing a single agent loop to run unit tests, push Git branches, or toggle <strong>ESP32</strong> smart-home relays over <code>MQTT</code>.</p>
-        `
-      }
-    },
-    {
-      id: 'note-ev-pareto',
-      tr: {
-        topic: 'NÜMERİK OPTİMİZASYON',
+        topic: 'NÖROTEKNOLOJİ & 3B GÖRÜ',
         date: 'Kasım 2026 • 5 dk',
-        title: 'Lityum-İyon Bataryalarda Hızlı Şarj, Isı ve Yaşlanma Ödünleşimi',
-        excerpt: 'Thevenin eşdeğer devre ODE sistemi üzerinde RK4 ve SLSQP kullanarak geleneksel CC-CV şarjına alternatif Pareto-optimal akım profilleri üretmek.',
-        kicker: 'MÜHENDİSLİK NOTU // NÜMERİK ANALİZ',
+        title: 'Ortak 3B Sahne Modelinden 96-Kanallı V1 Görsel Korteks Fosfen Kodlamasına',
+        excerpt: 'NeuroVision mimarisinde yüksek çözünürlüklü kamera akışını sınırlı elektrot kapasitesine indirgerken anlamsal önem ve derinlik bilgisini korumak.',
+        kicker: 'ARAŞTIRMA NOTU // NEUROVISION',
         body: `
-          <p>Elektrikli araç bataryalarında şarj akımını artırmak süreyi kısaltırken iç direnç (<code>I²R</code>) kayıplarını karesel olarak büyütür ve termal yaşlanmayı hızlandırır. Bu nedenle problem tek amaçlı değil, kısıtlı bir <strong>çok amaçlı optimizasyon</strong> problemidir.</p>
-          <h4>1. Fizik Tabanlı ODE Simülasyonu</h4>
-          <p>Stanford ve NASA veri setlerinden kestirilen açık devre gerilimi (<code>OCV-SOC</code>) eğrileri ve polarizasyon parametreleri, 4. dereceden Runge-Kutta (<code>RK4</code>) çözücüsü ile zamana bağlı olarak entegre edilir.</p>
-          <h4>2. SLSQP ile Kısıtlı Çözüm ve Pareto Cephesi</h4>
-          <p>Maksimum hücre gerilimi (4.2V) ve güvenli sıcaklık üst sınırı eşitsizlik kısıtı olarak tanımlandığında, <code>SciPy SLSQP</code> çözücüsü yüksek SOC bölgelerinde akımı kademeli düşürerek sabit CC-CV protokolüne kıyasla ısı birikimini ve yaşlanma göstergesini anlamlı biçimde azaltır.</p>
+          <p>Kortikal görsel protez araştırmalarındaki temel darboğaz, milyonlarca piksellik doğal görüntüyü yalnızca onlarca/yüzlerce elektrottan oluşan <strong>V1 görsel korteks matrisine</strong> anlamlı biçimde kodlamaktır. Doğrudan parlaklık eşiklemesi uygulandığında arka plan gürültüsü kritik engelleri bastırır.</p>
+          <h4>1. Anlamsal Önem ve 3B Derinlik Füzyonu</h4>
+          <p><strong>NeuroVision</strong> içinde nesne bölütleme (YOLO/Seg), monoküler derinlik ve optik akış vektörleri tek bir <em>Ortak 3B Sahne Modelinde</em> birleştirilir. Yalnızca kullanıcıya yakın, hareketli veya görevle ilişkili nesneler 96-kanallı fosfen kodlayıcıya aktarılır.</p>
+          <h4>2. Eşzamanlı Görsel + İşitsel Kanal</h4>
+          <p>Düşük çözünürlüklü uzamsal farkındalık fosfen örüntüsüyle sağlanırken, yüksek yoğunluklu metin/reçete bilgisi (OCR) ve çarpışma süresi (<code>TTC</code>) uyarıları sesli AI asistanı üzerinden tamamlayıcı kanal olarak iletilir.</p>
         `
       },
       en: {
-        topic: 'NUMERICAL OPTIMIZATION',
+        topic: 'NEUROTECH & 3D VISION',
         date: 'November 2026 • 5 min read',
-        title: 'Balancing Charge Speed, Thermal Loss, and Degradation in EV Batteries',
-        excerpt: 'Solving coupled Thevenin electro-thermal ODEs with RK4 and SLSQP to discover Pareto-optimal charging profiles beyond standard CC-CV.',
-        kicker: 'ENGINEERING NOTE // SCIENTIFIC COMPUTING',
+        title: 'From Shared 3D Scene Models to 96-Channel V1 Cortical Phosphene Encoding',
+        excerpt: 'How NeuroVision compresses megapixel RGB-D streams into salient, low-bandwidth cortical electrode patterns alongside proactive voice AI.',
+        kicker: 'RESEARCH NOTE // NEUROVISION',
         body: `
-          <p>Pushing higher current into a lithium-ion cell cuts charging time linearly but amplifies resistive heating (<code>I²R</code>) quadratically, accelerating capacity fade. Designing optimal charging protocols is fundamentally a <strong>constrained multi-objective optimization</strong> problem.</p>
-          <h4>1. Coupled Electro-Thermal ODE Integration</h4>
-          <p>Using empirical OCV-SOC lookup curves and RC polarization parameters calibrated against Stanford and NASA datasets, cell voltage and core temperature states are integrated cleanly via 4th-order Runge-Kutta (<code>RK4</code>).</p>
-          <h4>2. Pareto Trade-Offs via SLSQP</h4>
-          <p>Enforcing hard upper bounds on terminal voltage (4.2V) and temperature via <code>SciPy SLSQP</code> yields multistage current trajectories that outperform conventional CC-CV baselines along the time-vs-aging Pareto front.</p>
+          <p>A core bottleneck in cortical visual prostheses is compressing high-dimensional camera imagery onto a sparse <strong>96-electrode V1 array</strong>. Naive edge or intensity downsampling floods the user's percept with background clutter.</p>
+          <h4>1. Salience-Weighted 3D Encoding</h4>
+          <p>In <strong>NeuroVision</strong>, segmentation masks, depth maps, and optical flow vectors populate a unified <em>Shared 3D Scene Model</em> so only task-relevant objects and approaching hazards trigger phosphene stimulation.</p>
+          <h4>2. Complementary Multimodal Feedback</h4>
+          <p>While cortical phosphenes convey fast spatial layout and motion cues, dense semantic tasks such as prescription OCR and time-to-collision (<code>TTC</code>) warnings are routed to the open-ear voice assistant.</p>
         `
       }
     },
     {
-      id: 'note-state-bfs',
+      id: 'note-turkish-transformers',
+      tr: {
+        topic: 'TÜRKÇE NLP & TRANSFORMERS',
+        date: 'Kasım 2026 • 4 dk',
+        title: 'Türkçe Metin Sınıflandırmada BERTurk, DistilBERTurk ve XLM-RoBERTa Ödünleşimi',
+        excerpt: 'Eklemeli Türkçe morfolojisinde tek dilli WordPiece dağarcığının çok dilli modellere üstünlüğü ve veri sızıntısı (leakage) temizliğinin önemi.',
+        kicker: 'DENEY NOTU // TURKISH NLP',
+        body: `
+          <p>Büyük ölçekli kullanıcı yorumu veri setlerinde bölümler arası (<code>train/test</code>) yinelenen metinler temizlenmediğinde model başarımı yapay olarak şişer. Duygu analizi kıyaslamamızda önce tüm bölümler arası birebir tekrarları arındırdık.</p>
+          <h4>1. Neden 110M Parametreli BERTurk, 278M XLM-RoBERTa'yı Geçti?</h4>
+          <p>Türkçenin zengin yapım/çekim ekleri çok dilli alt-kelime (subword) dağarcığında aşırı parçalanmaya uğrarken, doğrudan Türkçe korpus üzerinde eğitilmiş <strong>BERTurk</strong> kök ve ek sınırlarını çok daha isabetli temsil ederek <strong>0.8525 Macro-F1</strong> skoruna ulaştı.</p>
+          <h4>2. Üretim Ortamı İçin DistilBERTurk</h4>
+          <p>Bilgi damıtma (knowledge distillation) ile 68.1M parametreye indirgenen <strong>DistilBERTurk</strong>, eğitim ve çıkarım süresini yaklaşık %50 kısaltarak düşük gecikmeli senaryolar için güçlü bir alternatif sunar.</p>
+        `
+      },
+      en: {
+        topic: 'TURKISH NLP & TRANSFORMERS',
+        date: 'November 2026 • 4 min read',
+        title: 'Benchmarking BERTurk, DistilBERTurk, and XLM-RoBERTa Without Data Leakage',
+        excerpt: 'Why a 110M-parameter monolingual Turkish tokenizer outperforms a 278M multilingual encoder on agglutinative sentiment analysis.',
+        kicker: 'BENCHMARK NOTE // TURKISH NLP',
+        body: `
+          <p>Public review corpora frequently contain near-identical or repeated entries across splits. Enforcing strict cross-split deduplication before fine-tuning ensures our evaluation reflects true generalization.</p>
+          <h4>1. Monolingual Subword Advantage in Agglutinative Morphology</h4>
+          <p>Despite having less than half the parameter count, <strong>BERTurk</strong> (<code>110.6M</code>, <strong>0.8525 Macro-F1</strong>) outperformed <strong>XLM-RoBERTa</strong> (<code>278M</code>, <code>0.8324</code>) thanks to a dedicated Turkish WordPiece vocabulary that preserves stem-suffix boundaries.</p>
+          <h4>2. Latency vs. Accuracy with DistilBERTurk</h4>
+          <p>At <code>68.1M</code> parameters, <strong>DistilBERTurk</strong> halves training duration, offering a practical operating point for CPU or edge deployments.</p>
+        `
+      }
+    },
+    {
+      id: 'note-istanbul-astar',
       tr: {
         topic: 'ÇİZGE ALGORİTMALARI',
-        date: 'Ocak 2026 • 4 dk',
-        title: 'Çok Modlu Ulaşım Ağlarında Neden Klasik BFS Yetersiz Kalır?',
-        excerpt: '7.000+ duraklı şehir içi ulaşım çizgesinde yürüme bağlantılarının aktarma sayısını bozmasını durum uzayı (state-space) modellemesiyle çözmek.',
-        kicker: 'MÜHENDİSLİK NOTU // ALGORİTMALAR',
+        date: 'Kasım 2026 • 5 dk',
+        title: '22.000+ Duraklı İstanbul Ulaşım Çizgesinde A* ve Baskınlık Budaması',
+        excerpt: 'Çok modlu toplu taşıma ağında frozenset hat kesişimi ve Haversine alt sınır sezgiseliyle hem sahte aktarmaları önlemek hem de aramayı hızlandırmak.',
+        kicker: 'MÜHENDİSLİK NOTU // AKILLI ROTA & EV PARETO',
         body: `
-          <p>Gerçek dünya toplu taşıma ağlarında her durak geçişini eşit ağırlıklı bir kenar olarak kabul eden standart <code>BFS</code>, en az duraklı yolu bulur; ancak yolcunun aradığı şey <strong>en az araç değiştirmeli (aktarmalı)</strong> rotadır.</p>
-          <h4>1. Durum Uzayı Tanımı: <code>(durak_id, hat_turu)</code></h4>
-          <p>Ziyaret kümesini yalnızca düğüm kimliği yerine aktif ulaşım moduyla genişlettiğimizde, aynı metro veya otobüs hattında 12 durak ilerlemek <strong>0 aktarma</strong> olarak korunurken yalnızca farklı bir araca geçişler aktarma sayacını artırır.</p>
-          <h4>2. Yürüme Kenarlarının Modellenmesi</h4>
-          <p>İki yakın istasyon arasındaki yürüme kenarları aktarma sayılmaz; ancak ağırlıklı Dijkstra tarafında 600 saniyelik başlangıç maliyetiyle dengelenerek algoritmanın toplu taşıma yerine gerçekçi olmayan uzun yürüyüşler önermesi engellenir.</p>
+          <p>22.000'den fazla durak ve 250.000+ yönlü kenardan oluşan İstanbul ulaşım ağında aynı koridoru paylaşan birden fazla İETT veya metro hattı bulunur. Her kenara tek bir hat kimliği atamak, yolcu araçtan inmediği halde sahte aktarma ve hatalı <strong>İstanbulkart</strong> ücreti üretir.</p>
+          <h4>1. <code>frozenset</code> Hat Kesişimi ve Çok Kaynaklı A*</h4>
+          <p>Ardışık duraklar arasındaki ortak hat kümesini <code>frozenset</code> kesişimiyle takip ettiğimizde, kesişim boşalmadığı sürece yolcunun aynı araçta kaldığı matematiksel olarak garanti edilir.</p>
+          <h4>2. Baskınlık (Dominance) Budaması</h4>
+          <p>Aynı durağa hem daha geç varan hem de daha fazla aktarma yapmış olan alt durumlar öncelik kuyruğundan erken budanarak 3 farklı kriterdeki (<em>En Hızlı, En Az Aktarma, Dengeli</em>) rotalar anlık olarak hesaplanır.</p>
         `
       },
       en: {
         topic: 'GRAPH ALGORITHMS',
-        date: 'January 2026 • 4 min read',
-        title: 'Why Naive BFS Fails on Multimodal Urban Transit Graphs',
-        excerpt: 'Modeling (node_id, transport_mode) state tuples across 7,000+ GeoJSON transit stops to separate walking connectors from true vehicle transfers.',
-        kicker: 'ENGINEERING NOTE // ALGORITHMS',
+        date: 'November 2026 • 5 min read',
+        title: 'Scaling Multimodal A* with Dominance Pruning Across 22,000+ Istanbul Stops',
+        excerpt: 'Eliminating phantom transfers and duplicate Istanbulkart fares via frozenset corridor intersection and admissible Haversine heuristics.',
+        kicker: 'ENGINEERING NOTE // MULTIMODAL ROUTING',
         body: `
-          <p>On a multimodal public transit graph, textbook <code>BFS</code> minimizes stop count rather than what commuters actually care about: <strong>minimizing vehicle-to-vehicle transfers</strong>.</p>
-          <h4>1. Expanding the State Tuple: <code>(stop_id, line_mode)</code></h4>
-          <p>By tracking the active line/mode inside the visited state space, riding 12 consecutive stations on the same rail line incurs <strong>zero transfer cost</strong>, whereas switching from bus to rail increments the transfer counter accurately.</p>
-          <h4>2. Calibrating Walking Connectors</h4>
-          <p>Short pedestrian links bridge nearby stations without counting as a vehicle transfer, while a calibrated 600-second walking penalty in our line-aware Dijkstra solver prevents unrealistic cross-city walking detours.</p>
+          <p>Across 22,000+ transit stops and 250,000+ directed edges in Istanbul, dozens of bus and rail lines share trunk corridors. Modeling edges naively triggers false transfers and overcharges tiered <strong>Istanbulkart</strong> fares.</p>
+          <h4>1. Corridor Continuity via <code>frozenset</code> Intersection</h4>
+          <p>Maintaining the active candidate line set via <code>frozenset</code> intersections along consecutive stops guarantees zero transfer penalty whenever at least one common route continues.</p>
+          <h4>2. State Dominance Pruning</h4>
+          <p>Pruning states dominated in both arrival time and transfer count keeps multi-source A* expansion fast enough for interactive live traffic and edge-closure simulations.</p>
         `
       }
     }
@@ -556,7 +592,7 @@
   if (currentTheme !== 'dark' && currentTheme !== 'light') currentTheme = 'dark';
 
   let activeFilter = 'all';
-  let activeModalItem = null; // { type: 'project' | 'note', id: string }
+  let activeModalItem = null;
 
   const htmlEl = document.documentElement;
   const langToggleBtn = document.getElementById('lang-toggle');
@@ -695,38 +731,6 @@
     });
   }
 
-  function applyLanguage(lang) {
-    currentLang = lang;
-    htmlEl.setAttribute('lang', lang);
-    localStorage.setItem('samet_portfolio_lang', lang);
-
-    const dict = i18n[lang];
-    document.title = dict.pageTitle;
-
-    if (langLabelEl) {
-      langLabelEl.textContent = lang === 'tr' ? 'EN' : 'TR';
-    }
-
-    document.querySelectorAll('[data-i18n]').forEach((el) => {
-      const key = el.getAttribute('data-i18n');
-      const val = getNestedValue(dict, key);
-      if (val !== null) el.textContent = val;
-    });
-
-    document.querySelectorAll('[data-i18n-html]').forEach((el) => {
-      const key = el.getAttribute('data-i18n-html');
-      const val = getNestedValue(dict, key);
-      if (val !== null) el.innerHTML = val;
-    });
-
-    renderProjects();
-    renderNotes();
-
-    if (activeModalItem) {
-      populateModalContent(activeModalItem.type, activeModalItem.id);
-    }
-  }
-
   /* ------------------------------------------------------------------------
      6. ACCESSIBLE MODAL LOGIC
      ------------------------------------------------------------------------ */
@@ -779,7 +783,90 @@
   }
 
   /* ------------------------------------------------------------------------
-     7. EVENT LISTENERS & UI INTERACTIONS
+     7. HERO SIMULATION METADATA & LANGUAGE APPLICATION
+     ------------------------------------------------------------------------ */
+  let currentSimMode = 'neuro';
+  const simMeta = {
+    neuro: {
+      projectId: 'neurovision',
+      tr: {
+        title: 'NeuroVision — 96-Kanal V1 Fosfen & 3B Sahne',
+        sub: 'Ortak 3B Sahne Modeli + Neural Encoder + Sesli AI Asistan'
+      },
+      en: {
+        title: 'NeuroVision — 96-Ch V1 Phosphene & 3D Scene',
+        sub: 'Shared 3D Scene Model + Neural Encoder + Voice AI'
+      }
+    },
+    pareto: {
+      projectId: 'ev-battery',
+      tr: {
+        title: 'EV Batarya Şarj Optimizasyonu — Pareto Cephesi',
+        sub: 'Thevenin ODE + RK4 • SLSQP vs Klasik CC-CV'
+      },
+      en: {
+        title: 'EV Battery Charging — Pareto Trade-Off Frontier',
+        sub: 'Thevenin ODE + RK4 • SLSQP vs Standard CC-CV'
+      }
+    },
+    graph: {
+      projectId: 'smart-city-route',
+      tr: {
+        title: 'İstanbul Çok Modlu A* Rota & Ücret Motoru',
+        sub: '22.000+ Durak & 250K+ Kenar • Haversine A* & İstanbulkart'
+      },
+      en: {
+        title: 'Istanbul Multimodal A* Transit & Fare Engine',
+        sub: '22,000+ Stops & 250K+ Edges • Haversine A* & Pruning'
+      }
+    }
+  };
+
+  function updateSimCaption() {
+    const titleEl = document.getElementById('lab-caption-title');
+    const subEl = document.getElementById('lab-caption-sub');
+    const meta = simMeta[currentSimMode] && simMeta[currentSimMode][currentLang];
+    if (meta && titleEl && subEl) {
+      titleEl.textContent = meta.title;
+      subEl.textContent = meta.sub;
+    }
+  }
+
+  function applyLanguage(lang) {
+    currentLang = lang;
+    htmlEl.setAttribute('lang', lang);
+    localStorage.setItem('samet_portfolio_lang', lang);
+
+    const dict = i18n[lang];
+    document.title = dict.pageTitle;
+
+    if (langLabelEl) {
+      langLabelEl.textContent = lang === 'tr' ? 'EN' : 'TR';
+    }
+
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const key = el.getAttribute('data-i18n');
+      const val = getNestedValue(dict, key);
+      if (val !== null) el.textContent = val;
+    });
+
+    document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+      const key = el.getAttribute('data-i18n-html');
+      const val = getNestedValue(dict, key);
+      if (val !== null) el.innerHTML = val;
+    });
+
+    renderProjects();
+    renderNotes();
+    updateSimCaption();
+
+    if (activeModalItem) {
+      populateModalContent(activeModalItem.type, activeModalItem.id);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     8. EVENT LISTENERS & UI INTERACTIONS
      ------------------------------------------------------------------------ */
   if (langToggleBtn) {
     langToggleBtn.addEventListener('click', () => {
@@ -884,8 +971,7 @@
   sections.forEach((sec) => sectionObserver.observe(sec));
 
   /* ------------------------------------------------------------------------
-     8. BESPOKE TOPOGRAPHIC SILK FLOW CANVAS BACKGROUND
-     Organic harmonic contour ribbons in warm copper & sage-teal
+     9. BESPOKE TOPOGRAPHIC SILK FLOW CANVAS BACKGROUND
      ------------------------------------------------------------------------ */
   function initAmbientCanvas() {
     const canvas = document.getElementById('ambient-canvas');
@@ -933,7 +1019,6 @@
       const copperAlpha = isLight ? 0.075 : 0.068;
       const sageAlpha = isLight ? 0.055 : 0.048;
 
-      // Soft interactive ambient focal glow
       const glowX = pointer.x * width;
       const glowY = pointer.y * height;
       const radial = ctx.createRadialGradient(glowX, glowY, 10, glowX, glowY, Math.max(width, height) * 0.48);
@@ -949,7 +1034,6 @@
       ctx.fillStyle = radial;
       ctx.fillRect(0, 0, width, height);
 
-      // Flowing harmonic topographic contour ribbons (no grid lines, no dots)
       const ribbonCount = 7;
       ctx.lineWidth = 1.15;
 
@@ -970,11 +1054,8 @@
           const pointerPull = (pointer.y - 0.5) * 28 * Math.exp(-Math.pow(nx - pointer.x, 2) * 5.5);
           const y = baseY + wave1 + wave2 + pointerPull;
 
-          if (x === 0) {
-            ctx.moveTo(x, y);
-          } else {
-            ctx.lineTo(x, y);
-          }
+          if (x === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
         }
         ctx.strokeStyle = `hsla(${strokeHue}, ${alpha.toFixed(4)})`;
         ctx.stroke();
@@ -999,59 +1080,12 @@
   }
 
   /* ------------------------------------------------------------------------
-     9. ISTANBUL CLOCK & INTERACTIVE 3-MODE HERO ENGINEERING SIMULATION
+     10. ISTANBUL CLOCK & INTERACTIVE 3-MODE HERO ENGINEERING SIMULATION
      Modes:
-       - 'agents': F.R.I.D.A.Y. NEXUS Multi-Agent LLM + ESP32 MQTT Graph
+       - 'neuro' : NeuroVision 96-Channel V1 Cortical Phosphene & 3D Scene Encoder
        - 'pareto': EV Battery SLSQP Pareto Front vs CC-CV Trajectory
-       - 'graph' : 7,000+ Stop State-Space BFS / Dijkstra Transit Search
+       - 'graph' : Istanbul 22,000+ Stop Multimodal A* & Dominance Pruning
      ------------------------------------------------------------------------ */
-  let currentSimMode = 'agents';
-  const simMeta = {
-    agents: {
-      projectId: 'friday-nexus',
-      tr: {
-        title: 'F.R.I.D.A.Y. NEXUS — Hibrit Çoklu Ajan Ağı',
-        sub: 'Ollama (DeepSeek / Qwen) + Gemini API + ESP32 MQTT'
-      },
-      en: {
-        title: 'F.R.I.D.A.Y. NEXUS — Hybrid Multi-Agent Mesh',
-        sub: 'Ollama (DeepSeek / Qwen) + Gemini API + ESP32 MQTT'
-      }
-    },
-    pareto: {
-      projectId: 'ev-battery',
-      tr: {
-        title: 'EV Batarya Şarj Optimizasyonu — Pareto Cephesi',
-        sub: 'Thevenin ODE + RK4 • SLSQP vs Klasik CC-CV'
-      },
-      en: {
-        title: 'EV Battery Charging — Pareto Trade-Off Frontier',
-        sub: 'Thevenin ODE + RK4 • SLSQP vs Standard CC-CV'
-      }
-    },
-    graph: {
-      projectId: 'smart-city-route',
-      tr: {
-        title: 'Akıllı Şehir Ulaşım Ağı — Durum Uzaylı Rota',
-        sub: '7.000+ GeoJSON Durak • State-Space BFS & Dijkstra'
-      },
-      en: {
-        title: 'Smart City Transit — State-Space Pathfinding',
-        sub: '7,000+ GeoJSON Stops • State-Space BFS & Dijkstra'
-      }
-    }
-  };
-
-  function updateSimCaption() {
-    const titleEl = document.getElementById('lab-caption-title');
-    const subEl = document.getElementById('lab-caption-sub');
-    const meta = simMeta[currentSimMode] && simMeta[currentSimMode][currentLang];
-    if (meta && titleEl && subEl) {
-      titleEl.textContent = meta.title;
-      subEl.textContent = meta.sub;
-    }
-  }
-
   function initIstanbulClock() {
     const clockEl = document.getElementById('ist-clock-text');
     if (!clockEl) return;
@@ -1095,7 +1129,7 @@
 
     tabs.forEach((btn) => {
       btn.addEventListener('click', () => {
-        setSimMode(btn.getAttribute('data-sim-mode') || 'agents', true);
+        setSimMode(btn.getAttribute('data-sim-mode') || 'neuro', true);
       });
     });
 
@@ -1106,8 +1140,7 @@
       });
     }
 
-    // Gentle auto-cycle every 6.5s until user interacts
-    const modeOrder = ['agents', 'pareto', 'graph'];
+    const modeOrder = ['neuro', 'pareto', 'graph'];
     setInterval(() => {
       if (!userLockedMode && !document.hidden) {
         const nextIdx = (modeOrder.indexOf(currentSimMode) + 1) % modeOrder.length;
@@ -1128,7 +1161,6 @@
     window.addEventListener('resize', resizeSim, { passive: true });
     resizeSim();
 
-    // Fixed transit network topology for Mode 03
     const graphNodes = [
       { x: 0.11, y: 0.56, label: 'KADIKÖY', optimalIdx: 0 },
       { x: 0.24, y: 0.30, label: '' },
@@ -1171,77 +1203,106 @@
       ctx.fillText(text, x, y + 0.5);
     }
 
-    function drawAgentsMode(pal) {
-      const nodes = {
-        input: { x: w * 0.14, y: h * 0.52, label: currentLang === 'tr' ? 'İSTEK / SES' : 'PROMPT / VOICE' },
-        router: { x: w * 0.42, y: h * 0.52, label: 'ORCHESTRATOR' },
-        local: { x: w * 0.72, y: h * 0.28, label: 'OLLAMA • QWEN' },
-        cloud: { x: w * 0.72, y: h * 0.76, label: 'GEMINI API' },
-        code: { x: w * 0.89, y: h * 0.16, label: 'PY / GIT' },
-        iot: { x: w * 0.89, y: h * 0.86, label: 'ESP32 MQTT' }
-      };
+    function drawNeuroVisionMode(pal) {
+      // Left: RGB-D Camera -> Shared 3D Scene -> Splits to Right: 12x8 (96-ch) V1 Phosphene Matrix & Voice AI
+      const camNode = { x: w * 0.15, y: h * 0.38, label: 'RGB-D + YOLO' };
+      const sceneNode = { x: w * 0.40, y: h * 0.52, label: currentLang === 'tr' ? '3B SAHNE' : '3D SCENE' };
+      const voiceNode = { x: w * 0.40, y: h * 0.83, label: 'WHISPER / TTS' };
 
-      const links = [
-        [nodes.input, nodes.router, true],
-        [nodes.router, nodes.local, true],
-        [nodes.router, nodes.cloud, false],
-        [nodes.local, nodes.code, true],
-        [nodes.cloud, nodes.iot, false]
+      // Matrix frame on the right (12 cols x 8 rows = 96 electrodes)
+      const cols = 12;
+      const rows = 8;
+      const gridW = Math.min(w * 0.36, 195);
+      const gridH = gridW * (rows / cols);
+      const gx = w * 0.58;
+      const gy = (h - gridH) * 0.5 + 4;
+
+      // Conduits
+      const conduits = [
+        [camNode, sceneNode, true],
+        [sceneNode, { x: gx, y: gy + gridH * 0.45 }, true],
+        [sceneNode, voiceNode, false]
       ];
 
-      links.forEach(([a, b, warm], idx) => {
-        const cpx1 = a.x + (b.x - a.x) * 0.5;
-        const cpy1 = a.y;
-        const cpx2 = a.x + (b.x - a.x) * 0.5;
-        const cpy2 = b.y;
-
+      conduits.forEach(([a, b, warm], idx) => {
+        const cx1 = a.x + (b.x - a.x) * 0.5;
+        const cx2 = cx1;
         ctx.beginPath();
         ctx.moveTo(a.x, a.y);
-        ctx.bezierCurveTo(cpx1, cpy1, cpx2, cpy2, b.x, b.y);
+        ctx.bezierCurveTo(cx1, a.y, cx2, b.y, b.x, b.y);
         ctx.strokeStyle = warm ? pal.copperLine : pal.sageLine;
         ctx.lineWidth = 1.6;
         ctx.stroke();
 
-        // Moving signal pulse along cubic bezier
-        const u = (simTime * 0.55 + idx * 0.23) % 1;
+        const u = (simTime * 0.6 + idx * 0.28) % 1;
         const inv = 1 - u;
-        const px =
-          inv * inv * inv * a.x +
-          3 * inv * inv * u * cpx1 +
-          3 * inv * u * u * cpx2 +
-          u * u * u * b.x;
-        const py =
-          inv * inv * inv * a.y +
-          3 * inv * inv * u * cpy1 +
-          3 * inv * u * u * cpy2 +
-          u * u * u * b.y;
-
+        const px = inv * inv * inv * a.x + 3 * inv * inv * u * cx1 + 3 * inv * u * u * cx2 + u * u * u * b.x;
+        const py = inv * inv * inv * a.y + 3 * inv * inv * u * a.y + 3 * inv * u * u * b.y + u * u * u * b.y;
         ctx.beginPath();
-        ctx.arc(px, py, 3.5, 0, Math.PI * 2);
+        ctx.arc(px, py, 3.3, 0, Math.PI * 2);
         ctx.fillStyle = warm ? pal.copper : pal.sage;
         ctx.fill();
       });
 
-      drawPill(nodes.input.x, nodes.input.y, nodes.input.label, pal);
-      drawPill(nodes.router.x, nodes.router.y, nodes.router.label, {
+      // Outer V1 Array Housing
+      ctx.strokeStyle = pal.pillStroke;
+      ctx.fillStyle = pal.pillBg;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.roundRect(gx - 10, gy - 12, gridW + 20, gridH + 24, 10);
+      ctx.fill();
+      ctx.stroke();
+
+      // 96-Channel V1 Phosphene Stimulation Pattern (moving salient silhouette)
+      const cxFocus = 0.5 + Math.sin(simTime * 0.85) * 0.22;
+      const cyFocus = 0.5 + Math.cos(simTime * 0.65) * 0.18;
+
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const nx = (c + 0.5) / cols;
+          const ny = (r + 0.5) / rows;
+          const ex = gx + nx * gridW;
+          const ey = gy + ny * gridH;
+
+          const dist = Math.hypot(nx - cxFocus, (ny - cyFocus) * 1.15);
+          // Ring/contour + core salience activation
+          const salience = Math.max(0, Math.exp(-Math.pow(dist - 0.18, 2) * 38) * 0.95 + Math.exp(-dist * dist * 18) * 0.55);
+
+          ctx.beginPath();
+          ctx.arc(ex, ey, 2.2 + salience * 2.4, 0, Math.PI * 2);
+          if (salience > 0.28) {
+            ctx.fillStyle = salience > 0.62 ? pal.copper : pal.sage;
+            ctx.globalAlpha = Math.min(1, 0.35 + salience * 0.75);
+          } else {
+            ctx.fillStyle = pal.muted;
+            ctx.globalAlpha = 0.22;
+          }
+          ctx.fill();
+          ctx.globalAlpha = 1;
+        }
+      }
+
+      ctx.font = '500 9.5px "JetBrains Mono", ui-monospace, monospace';
+      ctx.fillStyle = pal.muted;
+      ctx.textAlign = 'center';
+      ctx.fillText('96-CH V1 CORTEX ARRAY', gx + gridW / 2, gy + gridH + 24);
+
+      drawPill(camNode.x, camNode.y, camNode.label, pal);
+      drawPill(sceneNode.x, sceneNode.y, sceneNode.label, {
         pillBg: pal.copperSoft,
         pillStroke: pal.copper,
         pillText: pal.text
       });
-      drawPill(nodes.local.x, nodes.local.y, nodes.local.label, pal);
-      drawPill(nodes.cloud.x, nodes.cloud.y, nodes.cloud.label, pal);
-      drawPill(nodes.code.x, nodes.code.y, nodes.code.label, pal);
-      drawPill(nodes.iot.x, nodes.iot.y, nodes.iot.label, {
+      drawPill(voiceNode.x, voiceNode.y, voiceNode.label, {
         pillBg: pal.sageSoft,
         pillStroke: pal.sage,
         pillText: pal.text
       });
 
-      // Telemetry HUD top-left
       ctx.fillStyle = pal.muted;
       ctx.font = '400 10.5px "JetBrains Mono", ui-monospace, monospace';
       ctx.textAlign = 'left';
-      ctx.fillText('LOCAL INFERENCE: 18ms  •  MQTT BROKER: ONLINE', 18, 24);
+      ctx.fillText('V1 PHOSPHENE ENCODER: 96 CH  •  TTC HAZARD: SAFE', 18, 22);
     }
 
     function drawParetoMode(pal) {
@@ -1252,7 +1313,6 @@
       const pw = w - padL - padR;
       const ph = h - padT - padB;
 
-      // Axes
       ctx.strokeStyle = pal.axis;
       ctx.lineWidth = 1;
       ctx.beginPath();
@@ -1261,7 +1321,6 @@
       ctx.lineTo(padL + pw, padT + ph);
       ctx.stroke();
 
-      // Dashed CC-CV baseline curve (higher heat/aging — sits above optimal frontier)
       ctx.save();
       ctx.setLineDash([5, 5]);
       ctx.strokeStyle = pal.muted;
@@ -1278,7 +1337,6 @@
       ctx.stroke();
       ctx.restore();
 
-      // Optimal SLSQP Convex Pareto Frontier (lower heat/aging for every charge duration)
       ctx.strokeStyle = pal.copper;
       ctx.lineWidth = 2.4;
       ctx.beginPath();
@@ -1292,7 +1350,6 @@
       }
       ctx.stroke();
 
-      // Scanning optimal operating point
       const scan = 0.22 + (Math.sin(simTime * 0.9) * 0.5 + 0.5) * 0.55;
       const sx = padL + pw * (0.08 + scan * 0.86);
       const sLoss = 0.10 + 0.66 * Math.exp(-scan * 2.9);
@@ -1332,7 +1389,6 @@
     }
 
     function drawGraphMode(pal) {
-      // Base transit network edges
       ctx.lineWidth = 1.1;
       ctx.strokeStyle = pal.axis;
       graphEdges.forEach(([i, j]) => {
@@ -1344,7 +1400,6 @@
         ctx.stroke();
       });
 
-      // Highlighted optimal multimodal path
       const progress = (simTime * 0.65) % (optimalEdges.length + 1.2);
       ctx.lineWidth = 2.6;
       ctx.strokeStyle = pal.copper;
@@ -1359,7 +1414,6 @@
         ctx.stroke();
       });
 
-      // Nodes
       graphNodes.forEach((n) => {
         const nx = n.x * w;
         const ny = n.y * h;
@@ -1383,8 +1437,8 @@
       ctx.textAlign = 'left';
       ctx.fillText(
         currentLang === 'tr'
-          ? 'STATE-SPACE BFS + DIJKSTRA  •  7.240 DURAK  •  1 AKTARMA'
-          : 'STATE-SPACE BFS + DIJKSTRA  •  7,240 STOPS  •  1 TRANSFER',
+          ? 'HAVERSINE A* + PRUNING  •  22.000+ DURAK  •  250K+ KENAR'
+          : 'HAVERSINE A* + PRUNING  •  22,000+ STOPS  •  250K+ EDGES',
         18,
         24
       );
@@ -1408,7 +1462,7 @@
         pillText: isLight ? '#161b22' : '#f4f1ea'
       };
 
-      if (currentSimMode === 'agents') drawAgentsMode(pal);
+      if (currentSimMode === 'neuro') drawNeuroVisionMode(pal);
       else if (currentSimMode === 'pareto') drawParetoMode(pal);
       else drawGraphMode(pal);
 
@@ -1420,27 +1474,12 @@
     renderSimFrame();
   }
 
-  /* Hook language switcher to also refresh simulation caption */
-  const origApplyLanguage = applyLanguage;
-  function applyLanguageWithSim(lang) {
-    origApplyLanguage(lang);
-    updateSimCaption();
-  }
-  if (langToggleBtn) {
-    langToggleBtn.replaceWith(langToggleBtn.cloneNode(true));
-    const freshLangBtn = document.getElementById('lang-toggle');
-    freshLangBtn.addEventListener('click', () => {
-      applyLanguageWithSim(currentLang === 'tr' ? 'en' : 'tr');
-    });
-  }
-
   /* ------------------------------------------------------------------------
-     10. INITIALIZE
+     11. INITIALIZE
      ------------------------------------------------------------------------ */
   applyTheme(currentTheme);
-  applyLanguageWithSim(currentLang);
+  applyLanguage(currentLang);
   initIstanbulClock();
   initAmbientCanvas();
   initHeroLabSimulation();
 })();
-

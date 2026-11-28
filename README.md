@@ -1,8 +1,8 @@
 <div align="center">
   <img src="assets/og-preview.jpg" alt="Samet Oymak — Portfolio Preview" width="760" style="border-radius: 16px;" />
 
-  <h1>Samet Oymak — Developer Portfolio</h1>
-  <p><strong>AI Agents • Numerical Optimization • Algorithms • Full-Stack Web &amp; Mobile</strong></p>
+  <h1>Samet Oymak — Developer &amp; AI Research Portfolio</h1>
+  <p><strong>Artificial Vision (NeuroVision) • Turkish NLP &amp; Transformers • Numerical Optimization • Full-Stack Web &amp; Mobile</strong></p>
 
   <p>
     <a href="https://sametoymak99.github.io/portfolio/">
@@ -27,9 +27,9 @@
 
 ## 👨‍💻 Hakkımda / About
 
-**İstanbul Medeniyet Üniversitesi Bilgisayar Mühendisliği** (3. Sınıf • GNO: `3.22 / 4.00`) öğrencisiyim. Yerel ve bulut tabanlı büyük dil modelleriyle (LLM) çalışan çoklu ajan mimarileri, diferansiyel denklem tabanlı nümerik optimizasyon motorları, çizge algoritmaları ve gerçek zamanlı harita destekli web/mobil ürünler geliştiriyorum.
+**İstanbul Medeniyet Üniversitesi Bilgisayar Mühendisliği** (3. Sınıf • GNO: `3.22 / 4.00`) öğrencisiyim. 3B yapay görme ve görsel korteks fosfen simülasyonları (**NeuroVision**), veri sızıntısından arındırılmış Türkçe Transformer (**BERTurk**, **XLM-RoBERTa**) kıyaslamaları, diferansiyel denklem tabanlı nümerik optimizasyon motorları, büyük ölçekli **A\*** ulaşım algoritmaları ve gerçek zamanlı web/mobil platformlar geliştiriyorum.
 
-> *3rd-year Computer Engineering student at Istanbul Medeniyet University building hybrid local/cloud multi-agent AI assistants, scientific numerical optimization pipelines, and full-stack Flutter & PWA platforms.*
+> *3rd-year Computer Engineering student at Istanbul Medeniyet University building 3D cortical vision simulations, Turkish Transformer NLP benchmarks, numerical optimization pipelines, and full-stack Flutter & PWA platforms.*
 
 ---
 
@@ -37,20 +37,21 @@
 
 | Proje | Alan & Teknolojiler | Bağlantılar |
 | :--- | :--- | :--- |
-| **Toplan & Oyna (TOPLA)** | Sosyal & Rekabetçi Etkinlik Platformu — `Flutter`, `PWA`, `Supabase`, `PostGIS`, `OpenStreetMap` | [Canlı PWA ↗](https://sametoymak99.github.io/TOPLA/) • [GitHub ↗](https://github.com/Sametoymak99/TOPLA) |
-| **F.R.I.D.A.Y. NEXUS** | Çoklu Ajanlı Otonom AI OS & Donanım Köprüsü — `Python`, `Ollama (DeepSeek/Qwen)`, `Gemini API`, `MQTT`, `ESP32` | [GitHub ↗](https://github.com/Sametoymak99/friday-coder-project) |
-| **EV Battery Optimization** | Lityum-İyon Batarya Çok Amaçlı Şarj Optimizasyonu — `Python`, `SciPy SLSQP`, `Adam`, `RK4 ODE`, `Pareto` | [Colab ↗](https://colab.research.google.com/github/Sametoymak99/EV-Battery-Optimization/blob/main/notebooks/EV_Battery_Optimization_Full_Colab.ipynb) • [GitHub ↗](https://github.com/Sametoymak99/EV-Battery-Optimization) |
-| **Akıllı Şehir Rota Planlayıcı** | 7.000+ Duraklı Çok Modlu Ulaşım Çizge Motoru — `Python`, `Streamlit`, `State-Space BFS`, `Dijkstra`, `GeoJSON` | [Canlı App ↗](https://akilli-eh-r-rota-planlayici-vweyvngll2u9pcrtthfxet.streamlit.app/) • [GitHub ↗](https://github.com/Sametoymak99/AKILLI-EH-R-ROTA-PLANLAYICI) |
+| **NeuroVision** | Akıllı Gözlük, Ortak 3B Sahne Modeli & 96-Kanal V1 Fosfen Simülasyonu — `3D Simülasyon`, `PyTorch`, `YOLOv8/11`, `Depth & Flow`, `Web Speech AI` | [Canlı 3B Sim ↗](https://sametoymak99.github.io/NeuroVision/) • [GitHub ↗](https://github.com/Sametoymak99/NeuroVision) |
+| **Turkish Sentiment Benchmark** | Türkçe Duygu Analizinde Transformer Kıyaslaması (`0.8525 Macro-F1`) — `PyTorch`, `BERTurk`, `DistilBERTurk`, `XLM-RoBERTa`, `Hugging Face` | [Colab ↗](https://colab.research.google.com/github/Sametoymak99/turkish-sentiment-benchmark/blob/main/notebooks/duygu_analizi_model_karsilastirma.ipynb) • [GitHub ↗](https://github.com/Sametoymak99/turkish-sentiment-benchmark) |
+| **İstanbul Akıllı Rota Planlayıcı** | 22.000+ Durak & 250K+ Kenar Çok Modlu A* Rota, İstanbulkart & $\text{CO}_2$ Motoru — `Python`, `A* & Pruning`, `Streamlit`, `Folium`, `GeoJSON` | [Canlı App ↗](https://akilli-eh-r-rota-planlayici-vweyvngll2u9pcrtthfxet.streamlit.app/) • [GitHub ↗](https://github.com/Sametoymak99/AKILLI-EH-R-ROTA-PLANLAYICI) |
+| **Toplan & Oyna (TOPLAN-OYNA)** | Sosyal & Rekabetçi Etkinlik Platformu — `Flutter`, `PWA`, `Supabase`, `PostGIS`, `OpenStreetMap` | [Canlı PWA ↗](https://sametoymak99.github.io/TOPLAN-OYNA/) • [GitHub ↗](https://github.com/Sametoymak99/TOPLAN-OYNA) |
+| **Turkish NLP Pipeline** | Dilbilimsel Çözümlemeden (`Stanza`) `BERTurk` Dikkat Analizine Uçtan Uca NLP — `BERTurk`, `Stanza (UPOS/NER)`, `Word2Vec`, `TF-IDF`, `LinearSVC` | [Colab ↗](https://colab.research.google.com/github/Sametoymak99/turkish-nlp-pipeline/blob/main/turkish_nlp_pipeline.ipynb) • [GitHub ↗](https://github.com/Sametoymak99/turkish-nlp-pipeline) |
+| **EV Battery Optimization** | Lityum-İyon Batarya Çok Amaçlı Şarj Optimizasyonu — `Python`, `SciPy SLSQP`, `Adam`, `RK4 ODE`, `Pareto & Monte Carlo` | [Colab ↗](https://colab.research.google.com/github/Sametoymak99/EV-Battery-Optimization/blob/main/notebooks/EV_Battery_Optimization_Full_Colab.ipynb) • [GitHub ↗](https://github.com/Sametoymak99/EV-Battery-Optimization) |
 | **PyTorch & OpenCV Vision** | El Yazısı Rakam Tespiti & Sinir Ağı Sınıflandırma — `PyTorch`, `OpenCV`, `ANN / CNN`, `NumPy` | [GitHub ↗](https://github.com/Sametoymak99/DEEP_LEARNING) |
-| **DSA & Veri Analitiği** | Veri Yapıları, OOP & Keşifçi Veri Analizi — `C++`, `Java (Spring)`, `Python`, `Pandas`, `Seaborn` | [DSA Repo ↗](https://github.com/Sametoymak99/Data-Structures-and-Algorithm) • [EDA Repo ↗](https://github.com/Sametoymak99/data_analysis) |
 
 ---
 
 ## ✨ Portfolyo Web Sitesi Özellikleri
 
-- **İnteraktif 3 Modlu Mühendislik Simülasyonu:** Açılış sahnesinde çoklu ajan LLM/MQTT ağını (`01 // AI AGENTS`), batarya SLSQP Pareto cephesini (`02 // EV PARETO`) ve 7.000+ duraklı ulaşım çizge aramasını (`03 // 7K+ GRAPH`) canlı `Canvas` üzerinde simüle eden etkileşimli panel.
+- **İnteraktif 3 Modlu Mühendislik Simülasyonu:** Açılış sahnesinde 96-kanallı görsel korteks fosfen matrisini (`01 // NEUROVISION`), batarya SLSQP Pareto cephesini (`02 // EV PARETO`) ve 22.000+ duraklı A* ulaşım çizge aramasını (`03 // 22K+ A* GRAPH`) canlı `Canvas` üzerinde simüle eden etkileşimli panel.
 - **Özgün Atmosferik Arka Plan:** İmleç ataletine duyarlı, 60 FPS `Canvas2D` harmonik topografik ışık katmanları ve mikro doku (film-grain) yüzeyi (`prefers-reduced-motion` uyumlu).
-- **Çift Dil Desteği (`TR` / `EN`):** Sayfa yenilemeden tüm arayüzü, proje teknik incelemelerini ve mühendislik notlarını anında Türkçe ve İngilizce arasında değiştirme.
+- **Çift Dil Desteği (`TR` / `EN`):** Sayfa yenilemeden tüm arayüzü, proje teknik incelemelerini ve araştırma notlarını anında Türkçe ve İngilizce arasında değiştirme.
 - **Karanlık & Aydınlık Editoryal Tema:** *Obsidian & Warm Copper* karanlık tema ve *Warm Alabaster Paper* aydınlık tema desteği (`localStorage` kalıcılığı ile).
 - **İnteraktif Proje Filtreleme & Okuyucu Modalı:** Kategori bazlı proje filtreleme, teknik vaka analizi pencereleri ve mühendislik notları okuyucusu.
 - **Sıfır Bağımlılık & Yüksek Performans:** Saf semantik `HTML5`, modern `CSS3` tasarım dizgesi ve modüler `Vanilla JS` ile doğrudan GitHub Pages üzerinde anında yükleme.
