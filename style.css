@@ -228,23 +228,57 @@ button {
 
 .brand {
   display: inline-flex;
-  align-items: baseline;
-  gap: 0.6rem;
-  font-weight: 700;
-  font-size: 1.02rem;
-  letter-spacing: -0.02em;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: 600;
+  font-size: 0.96rem;
+  letter-spacing: -0.01em;
 }
 
-.brand-dot {
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--bg-chip);
+  border: 1px solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   color: var(--accent);
+  transition: transform 0.25s var(--ease-out), border-color 0.25s var(--ease-out);
 }
 
-.brand-sub {
+.brand:hover .brand-mark {
+  transform: rotate(-4deg) scale(1.04);
+  border-color: var(--accent);
+}
+
+.brand-handle {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 400;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.brand-handle span {
   color: var(--text-muted);
-  letter-spacing: 0.04em;
+}
+
+.ist-clock {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  color: var(--text-muted);
+  padding-right: 0.45rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ist-clock-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-secondary);
 }
 
 .nav-links {
@@ -349,54 +383,90 @@ button {
 }
 
 /* ==========================================================================
-   HERO SECTION
+   HERO SECTION — EDITORIAL MASTHEAD & INTERACTIVE LAB STAGE
    ========================================================================== */
 
 .hero {
-  padding-block: clamp(3.5rem, 8vw, 6.5rem) clamp(4rem, 7vw, 6rem);
+  padding-block: clamp(2rem, 4vw, 3.2rem) clamp(4rem, 7vw, 5.8rem);
   border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero-masthead-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding-bottom: 1.35rem;
+  margin-bottom: clamp(2.2rem, 4.5vw, 3.6rem);
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.masthead-status {
+  color: var(--accent-secondary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: clamp(2.5rem, 5vw, 4.5rem);
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(2.25rem, 4.5vw, 4rem);
   align-items: center;
 }
 
-.hero-kicker {
-  margin-bottom: 1.35rem;
+.hero-domains {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.9rem;
+}
+
+.hero-greeting {
+  display: block;
+  font-size: clamp(1rem, 1.4vw, 1.18rem);
+  font-weight: 500;
+  color: var(--text-secondary);
+  letter-spacing: -0.01em;
+  margin-bottom: 0.25rem;
 }
 
 .hero-title {
-  font-size: clamp(2.35rem, 4.6vw, 3.85rem);
+  font-size: clamp(3rem, 6.2vw, 5.1rem);
   font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.035em;
-  margin-bottom: 1.4rem;
-  max-width: 18ch;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  margin-bottom: 1.35rem;
 }
 
 .hero-title .serif-italic {
-  font-size: 1.08em;
+  font-size: 1.06em;
   font-weight: 400;
   color: var(--accent);
 }
 
 .hero-lead {
-  font-size: clamp(1.02rem, 1.3vw, 1.14rem);
+  font-size: clamp(1rem, 1.25vw, 1.12rem);
   color: var(--text-secondary);
-  max-width: 58ch;
-  margin-bottom: 2.1rem;
-  line-height: 1.75;
+  max-width: 54ch;
+  margin-bottom: 2rem;
+  line-height: 1.74;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.85rem;
-  margin-bottom: 2.8rem;
+  gap: 0.75rem;
+  margin-bottom: 2.1rem;
 }
 
 .btn {
@@ -454,97 +524,137 @@ button {
   transform: translateY(-2px);
 }
 
-/* Metrics Row */
-.hero-metrics {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
-  padding-top: 1.85rem;
-  border-top: 1px solid var(--border-subtle);
-}
-
-.metric-value {
-  font-family: var(--font-mono);
-  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
-  font-weight: 500;
-  color: var(--text-primary);
-  letter-spacing: -0.03em;
-  line-height: 1.2;
-}
-
-.metric-label {
-  font-size: 0.83rem;
-  color: var(--text-muted);
-  margin-top: 0.25rem;
-}
-
-/* Hero Specimen Visual Frame */
-.hero-visual-card {
-  position: relative;
-  border-radius: var(--radius-lg);
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  overflow: hidden;
-  box-shadow: var(--shadow-elevated);
-  transition: transform 0.5s var(--ease-out), border-color 0.35s var(--ease-out);
-}
-
-.hero-visual-card:hover {
-  border-color: var(--border-strong);
-}
-
-.specimen-topbar {
+/* Quick Live Deployments Strip */
+.hero-live-strip {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  padding: 0.85rem 1.15rem;
-  border-bottom: 1px solid var(--border-subtle);
+  gap: 0.55rem 1.1rem;
+  padding-top: 1.45rem;
+  border-top: 1px solid var(--border-subtle);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--text-muted);
+  font-size: 0.77rem;
 }
 
-.specimen-status {
+.live-strip-label {
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.live-strip-link {
+  color: var(--text-primary);
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  color: var(--accent-secondary);
+  gap: 0.3rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  background: var(--bg-chip);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 0.2s var(--ease-out), color 0.2s var(--ease-out);
 }
 
-.specimen-status-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent-secondary);
+.live-strip-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
-.specimen-media {
-  aspect-ratio: 4 / 3;
+/* Interactive Engineering Simulation Stage */
+.hero-lab-card {
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
   overflow: hidden;
-  background: #0c0e11;
+  box-shadow: var(--shadow-elevated);
+  backdrop-filter: blur(16px);
 }
 
-.specimen-media img {
+.lab-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+}
+
+.lab-tab {
+  padding: 0.85rem 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+  border-right: 1px solid var(--border-subtle);
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lab-tab:last-child {
+  border-right: none;
+}
+
+.lab-tab:hover {
+  color: var(--text-primary);
+}
+
+.lab-tab.active {
+  color: var(--accent);
+  background: var(--bg-card);
+  border-bottom-color: var(--accent);
+}
+
+.lab-stage-wrap {
+  position: relative;
+  aspect-ratio: 16 / 10.5;
+  width: 100%;
+  overflow: hidden;
+}
+
+#hero-sim-canvas {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform 0.7s var(--ease-out);
+  display: block;
 }
 
-.hero-visual-card:hover .specimen-media img {
-  transform: scale(1.035);
-}
-
-.specimen-footer {
-  padding: 1rem 1.15rem;
+.lab-footer {
+  padding: 0.95rem 1.2rem;
   border-top: 1px solid var(--border-subtle);
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  gap: 0.75rem;
+}
+
+.lab-caption-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.lab-caption-sub {
   font-family: var(--font-mono);
   font-size: 0.73rem;
-  color: var(--text-secondary);
+  color: var(--text-muted);
+  margin-top: 0.1rem;
+}
+
+.lab-open-link {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--accent);
+  padding: 0.38rem 0.75rem;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  transition: opacity 0.2s ease;
+}
+
+.lab-open-link:hover {
+  opacity: 0.85;
 }
 
 /* ==========================================================================
@@ -1253,8 +1363,8 @@ button {
     grid-template-columns: 1fr;
   }
 
-  .hero-visual-card {
-    max-width: 560px;
+  .ist-clock {
+    display: none;
   }
 
   .stack-grid {
@@ -1285,11 +1395,6 @@ button {
 
   .stack-grid {
     grid-template-columns: 1fr;
-  }
-
-  .hero-metrics {
-    grid-template-columns: 1fr;
-    gap: 1rem;
   }
 
   .languages-strip {

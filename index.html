@@ -49,8 +49,13 @@
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a href="#top" class="brand" id="brand-logo" aria-label="Samet Oymak Ana Sayfa">
-        <span>SAMET OYMAK<span class="brand-dot">.</span></span>
-        <span class="brand-sub">/ AI &amp; CS</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 8h6a3 3 0 0 1 0 6h-2a3 3 0 0 0 0 6h6"/>
+            <circle cx="17.5" cy="6.5" r="2" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+        <span class="brand-handle">samet<span>/oymak</span></span>
       </a>
 
       <nav class="nav-links" aria-label="Ana menü">
@@ -62,6 +67,10 @@
       </nav>
 
       <div class="nav-controls">
+        <div class="ist-clock" aria-label="İstanbul yerel saati">
+          <span class="ist-clock-dot"></span>
+          <span id="ist-clock-text">IST --:--</span>
+        </div>
         <button type="button" class="control-btn" id="lang-toggle" aria-label="Dili değiştir / Switch language">
           <span id="lang-label">EN</span>
         </button>
@@ -85,77 +94,95 @@
   </header>
 
   <main id="top">
-    <!-- Editorial Hero Section -->
+    <!-- Editorial Masthead & Interactive Engineering Stage -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow hero-kicker" data-i18n="hero.kicker">
-            İSTANBUL MEDENİYET ÜNİVERSİTESİ • BİLGİSAYAR MÜHENDİSLİĞİ
-          </div>
-
-          <h1 class="hero-title" data-i18n-html="hero.title">
-            Algoritmaları, nümerik modelleri ve yapay zeka ajanlarını <span class="serif-italic">gerçek dünya yazılımlarına</span> dönüştürüyorum.
-          </h1>
-
-          <p class="hero-lead" data-i18n="hero.lead">
-            Merhaba, ben Samet Oymak. Yerel ve bulut tabanlı büyük dil modelleriyle (LLM) çalışan çoklu ajan mimarileri, bilimsel optimizasyon simülasyonları ve yüksek etkileşimli web/mobil ürünler geliştiriyorum.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary" id="cta-explore-projects">
-              <span data-i18n="hero.ctaPrimary">Projeleri İncele</span>
-              <span aria-hidden="true">&rarr;</span>
-            </a>
-            <a href="#contact" class="btn btn-secondary" id="cta-contact" data-i18n="hero.ctaSecondary">
-              İletişime Geç
-            </a>
-            <a href="https://github.com/Sametoymak99" target="_blank" rel="noopener noreferrer" class="btn-icon-link" id="hero-github-link" aria-label="GitHub Profili" title="GitHub (@Sametoymak99)">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
-                <path d="M9 18c-4.51 2-5-2-7-2"/>
-              </svg>
-            </a>
-            <a href="https://www.linkedin.com/in/sametoymak" target="_blank" rel="noopener noreferrer" class="btn-icon-link" id="hero-linkedin-link" aria-label="LinkedIn Profili" title="LinkedIn (in/sametoymak)">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-                <rect width="4" height="12" x="2" y="9"/>
-                <circle cx="4" cy="4" r="2"/>
-              </svg>
-            </a>
-          </div>
-
-          <div class="hero-metrics">
-            <div>
-              <div class="metric-value">10+</div>
-              <div class="metric-label" data-i18n="hero.metric1">Açık Kaynak GitHub Deposu</div>
-            </div>
-            <div>
-              <div class="metric-value">3</div>
-              <div class="metric-label" data-i18n="hero.metric2">Canlı Web Uygulaması &amp; Colab</div>
-            </div>
-            <div>
-              <div class="metric-value">3.22 / 4.00</div>
-              <div class="metric-label" data-i18n="hero.metric3">3. Sınıf Lisans GNO</div>
-            </div>
-          </div>
+      <div class="container">
+        <div class="hero-masthead-strip">
+          <span data-i18n="hero.mastheadLeft">İSTANBUL MEDENİYET ÜNİVERSİTESİ • BİLGİSAYAR MÜHENDİSLİĞİ (3. SINIF • GNO 3.22)</span>
+          <span class="masthead-status">
+            <span class="ist-clock-dot"></span>
+            <span data-i18n="hero.mastheadRight">STAJ &amp; AR-GE İŞ BİRLİKLERİNE AÇIK</span>
+          </span>
         </div>
 
-        <aside class="hero-visual-card" id="hero-specimen" aria-label="Sistem Mimarisi Görseli">
-          <div class="specimen-topbar">
-            <span>SYS.2026 // SAMET.OYMAK</span>
-            <span class="specimen-status">
-              <span class="specimen-status-dot"></span>
-              <span data-i18n="hero.specimenStatus">AKTİF GELİŞTİRME</span>
-            </span>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-domains" data-i18n="hero.domains">
+              YAPAY ZEKA AJANLARI &bull; NÜMERİK OPTİMİZASYON &bull; FULL-STACK
+            </div>
+
+            <h1 class="hero-title">
+              <span class="hero-greeting" data-i18n="hero.greeting">Merhaba, ben</span>
+              <span>Samet <em class="serif-italic">Oymak</em></span>
+            </h1>
+
+            <p class="hero-lead" data-i18n="hero.lead">
+              Yerel ve bulut tabanlı dil modellerini birleştiren çoklu ajan sistemleri, diferansiyel denklem tabanlı optimizasyon motorları ve gerçek zamanlı harita/mobil uygulamalar geliştiriyorum.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary" id="cta-explore-projects">
+                <span data-i18n="hero.ctaPrimary">Seçili Çalışmalar</span>
+                <span aria-hidden="true">&darr;</span>
+              </a>
+              <a href="#contact" class="btn btn-secondary" id="cta-contact" data-i18n="hero.ctaSecondary">
+                İletişime Geç
+              </a>
+              <a href="https://github.com/Sametoymak99" target="_blank" rel="noopener noreferrer" class="btn-icon-link" id="hero-github-link" aria-label="GitHub Profili" title="GitHub (@Sametoymak99)">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+                  <path d="M9 18c-4.51 2-5-2-7-2"/>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/sametoymak" target="_blank" rel="noopener noreferrer" class="btn-icon-link" id="hero-linkedin-link" aria-label="LinkedIn Profili" title="LinkedIn (in/sametoymak)">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect width="4" height="12" x="2" y="9"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero-live-strip">
+              <span class="live-strip-label" data-i18n="hero.liveLabel">Canlı Sistemler:</span>
+              <a href="https://sametoymak99.github.io/TOPLA/" target="_blank" rel="noopener noreferrer" class="live-strip-link" id="hero-quick-topla">
+                <span>Toplan &amp; Oyna PWA</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+              <a href="https://akilli-eh-r-rota-planlayici-vweyvngll2u9pcrtthfxet.streamlit.app/" target="_blank" rel="noopener noreferrer" class="live-strip-link" id="hero-quick-route">
+                <span data-i18n="hero.quickRoute">Akıllı Rota App</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+              <a href="https://colab.research.google.com/github/Sametoymak99/EV-Battery-Optimization/blob/main/notebooks/EV_Battery_Optimization_Full_Colab.ipynb" target="_blank" rel="noopener noreferrer" class="live-strip-link" id="hero-quick-ev">
+                <span data-i18n="hero.quickEv">EV Batarya Colab</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
           </div>
-          <div class="specimen-media">
-            <img src="assets/hero-sculpture.webp" width="960" height="720" alt="Soyut endüstriyel cam, titanyum ve bronz geometrik mühendislik heykeli">
-          </div>
-          <div class="specimen-footer">
-            <span data-i18n="hero.specimenFocus">ODAK: AI AGENTS • OPTIMIZATION • FULL-STACK</span>
-            <span>41.0082° N, 28.9784° E</span>
-          </div>
-        </aside>
+
+          <!-- Interactive 3-Mode Live Engineering Simulation Stage -->
+          <aside class="hero-lab-card" id="hero-lab" aria-label="İnteraktif Mühendislik Simülasyonu">
+            <div class="lab-tabs" role="tablist" aria-label="Simülasyon modları">
+              <button type="button" class="lab-tab active" id="lab-tab-agents" data-sim-mode="agents">01 // AI AGENTS</button>
+              <button type="button" class="lab-tab" id="lab-tab-pareto" data-sim-mode="pareto">02 // EV PARETO</button>
+              <button type="button" class="lab-tab" id="lab-tab-graph" data-sim-mode="graph">03 // 7K+ GRAPH</button>
+            </div>
+
+            <div class="lab-stage-wrap">
+              <canvas id="hero-sim-canvas"></canvas>
+            </div>
+
+            <div class="lab-footer">
+              <div>
+                <div class="lab-caption-title" id="lab-caption-title">F.R.I.D.A.Y. NEXUS — Hibrit Çoklu Ajan Ağı</div>
+                <div class="lab-caption-sub" id="lab-caption-sub">Ollama (DeepSeek / Qwen) + Gemini API + ESP32 MQTT</div>
+              </div>
+              <button type="button" class="lab-open-link" id="lab-inspect-btn" data-i18n="hero.labInspect">
+                Mimariyi Gör &rarr;
+              </button>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
 

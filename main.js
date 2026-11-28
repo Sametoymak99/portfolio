@@ -24,16 +24,17 @@
         contact: 'İletişim'
       },
       hero: {
-        kicker: 'İSTANBUL MEDENİYET ÜNİVERSİTESİ • BİLGİSAYAR MÜHENDİSLİĞİ',
-        title: 'Algoritmaları, nümerik modelleri ve yapay zeka ajanlarını <span class="serif-italic">gerçek dünya yazılımlarına</span> dönüştürüyorum.',
-        lead: 'Merhaba, ben Samet Oymak. Yerel ve bulut tabanlı büyük dil modelleriyle (LLM) çalışan çoklu ajan mimarileri, bilimsel optimizasyon simülasyonları ve yüksek etkileşimli web/mobil ürünler geliştiriyorum.',
-        ctaPrimary: 'Projeleri İncele',
+        mastheadLeft: 'İSTANBUL MEDENİYET ÜNİVERSİTESİ • BİLGİSAYAR MÜHENDİSLİĞİ (3. SINIF • GNO 3.22)',
+        mastheadRight: 'STAJ & AR-GE İŞ BİRLİKLERİNE AÇIK',
+        domains: 'YAPAY ZEKA AJANLARI • NÜMERİK OPTİMİZASYON • FULL-STACK',
+        greeting: 'Merhaba, ben',
+        lead: 'Yerel ve bulut tabanlı dil modellerini birleştiren çoklu ajan sistemleri, diferansiyel denklem tabanlı optimizasyon motorları ve gerçek zamanlı harita/mobil uygulamalar geliştiriyorum.',
+        ctaPrimary: 'Seçili Çalışmalar',
         ctaSecondary: 'İletişime Geç',
-        metric1: 'Açık Kaynak GitHub Deposu',
-        metric2: 'Canlı Web Uygulaması & Colab',
-        metric3: '3. Sınıf Lisans GNO',
-        specimenStatus: 'AKTİF GELİŞTİRME',
-        specimenFocus: 'ODAK: AI AGENTS • OPTIMIZATION • FULL-STACK'
+        liveLabel: 'Canlı Sistemler:',
+        quickRoute: 'Akıllı Rota App',
+        quickEv: 'EV Batarya Colab',
+        labInspect: 'Mimariyi Gör →'
       },
       projects: {
         eyebrow: '01 // SEÇİLİ ÇALIŞMALAR',
@@ -114,16 +115,17 @@
         contact: 'Contact'
       },
       hero: {
-        kicker: 'ISTANBUL MEDENIYET UNIVERSITY • COMPUTER ENGINEERING',
-        title: 'Turning algorithms, numerical models, and AI agents into <span class="serif-italic">real-world software</span>.',
-        lead: 'Hi, I\'m Samet Oymak. I build multi-agent architectures powered by local and cloud LLMs, scientific numerical optimization engines, and interactive full-stack web & mobile applications.',
-        ctaPrimary: 'Explore Projects',
+        mastheadLeft: 'ISTANBUL MEDENIYET UNIVERSITY • COMPUTER ENGINEERING (3RD YEAR • GPA 3.22)',
+        mastheadRight: 'OPEN FOR R&D & ENGINEERING INTERNSHIPS',
+        domains: 'AI AGENTS • NUMERICAL OPTIMIZATION • FULL-STACK',
+        greeting: 'Hello, I\'m',
+        lead: 'I design multi-agent architectures uniting local and cloud LLMs, ODE-based numerical optimization engines, and real-time geospatial web & mobile applications.',
+        ctaPrimary: 'Selected Work',
         ctaSecondary: 'Get in Touch',
-        metric1: 'Open-Source GitHub Repositories',
-        metric2: 'Live Web Apps & Interactive Colab',
-        metric3: '3rd-Year Undergraduate GPA',
-        specimenStatus: 'ACTIVE ENGINEERING',
-        specimenFocus: 'FOCUS: AI AGENTS • OPTIMIZATION • FULL-STACK'
+        liveLabel: 'Live Systems:',
+        quickRoute: 'Smart Route App',
+        quickEv: 'EV Battery Colab',
+        labInspect: 'Inspect System →'
       },
       projects: {
         eyebrow: '01 // SELECTED WORK',
@@ -997,9 +999,448 @@
   }
 
   /* ------------------------------------------------------------------------
-     9. INITIALIZE
+     9. ISTANBUL CLOCK & INTERACTIVE 3-MODE HERO ENGINEERING SIMULATION
+     Modes:
+       - 'agents': F.R.I.D.A.Y. NEXUS Multi-Agent LLM + ESP32 MQTT Graph
+       - 'pareto': EV Battery SLSQP Pareto Front vs CC-CV Trajectory
+       - 'graph' : 7,000+ Stop State-Space BFS / Dijkstra Transit Search
+     ------------------------------------------------------------------------ */
+  let currentSimMode = 'agents';
+  const simMeta = {
+    agents: {
+      projectId: 'friday-nexus',
+      tr: {
+        title: 'F.R.I.D.A.Y. NEXUS — Hibrit Çoklu Ajan Ağı',
+        sub: 'Ollama (DeepSeek / Qwen) + Gemini API + ESP32 MQTT'
+      },
+      en: {
+        title: 'F.R.I.D.A.Y. NEXUS — Hybrid Multi-Agent Mesh',
+        sub: 'Ollama (DeepSeek / Qwen) + Gemini API + ESP32 MQTT'
+      }
+    },
+    pareto: {
+      projectId: 'ev-battery',
+      tr: {
+        title: 'EV Batarya Şarj Optimizasyonu — Pareto Cephesi',
+        sub: 'Thevenin ODE + RK4 • SLSQP vs Klasik CC-CV'
+      },
+      en: {
+        title: 'EV Battery Charging — Pareto Trade-Off Frontier',
+        sub: 'Thevenin ODE + RK4 • SLSQP vs Standard CC-CV'
+      }
+    },
+    graph: {
+      projectId: 'smart-city-route',
+      tr: {
+        title: 'Akıllı Şehir Ulaşım Ağı — Durum Uzaylı Rota',
+        sub: '7.000+ GeoJSON Durak • State-Space BFS & Dijkstra'
+      },
+      en: {
+        title: 'Smart City Transit — State-Space Pathfinding',
+        sub: '7,000+ GeoJSON Stops • State-Space BFS & Dijkstra'
+      }
+    }
+  };
+
+  function updateSimCaption() {
+    const titleEl = document.getElementById('lab-caption-title');
+    const subEl = document.getElementById('lab-caption-sub');
+    const meta = simMeta[currentSimMode] && simMeta[currentSimMode][currentLang];
+    if (meta && titleEl && subEl) {
+      titleEl.textContent = meta.title;
+      subEl.textContent = meta.sub;
+    }
+  }
+
+  function initIstanbulClock() {
+    const clockEl = document.getElementById('ist-clock-text');
+    if (!clockEl) return;
+    const tick = () => {
+      try {
+        const formatted = new Intl.DateTimeFormat('tr-TR', {
+          timeZone: 'Europe/Istanbul',
+          hour: '2-digit',
+          minute: '2-digit'
+        }).format(new Date());
+        clockEl.textContent = `IST ${formatted}`;
+      } catch (_) {
+        clockEl.textContent = 'IST UTC+3';
+      }
+    };
+    tick();
+    setInterval(tick, 20000);
+  }
+
+  function initHeroLabSimulation() {
+    const simCanvas = document.getElementById('hero-sim-canvas');
+    if (!simCanvas) return;
+    const ctx = simCanvas.getContext('2d');
+    if (!ctx) return;
+
+    const tabs = document.querySelectorAll('[data-sim-mode]');
+    const inspectBtn = document.getElementById('lab-inspect-btn');
+    let userLockedMode = false;
+    let simTime = 0;
+    let w = 0;
+    let h = 0;
+
+    function setSimMode(mode, locked = false) {
+      currentSimMode = mode;
+      if (locked) userLockedMode = true;
+      tabs.forEach((btn) => {
+        btn.classList.toggle('active', btn.getAttribute('data-sim-mode') === mode);
+      });
+      updateSimCaption();
+    }
+
+    tabs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        setSimMode(btn.getAttribute('data-sim-mode') || 'agents', true);
+      });
+    });
+
+    if (inspectBtn) {
+      inspectBtn.addEventListener('click', () => {
+        const meta = simMeta[currentSimMode];
+        if (meta) openModal('project', meta.projectId);
+      });
+    }
+
+    // Gentle auto-cycle every 6.5s until user interacts
+    const modeOrder = ['agents', 'pareto', 'graph'];
+    setInterval(() => {
+      if (!userLockedMode && !document.hidden) {
+        const nextIdx = (modeOrder.indexOf(currentSimMode) + 1) % modeOrder.length;
+        setSimMode(modeOrder[nextIdx], false);
+      }
+    }, 6500);
+
+    function resizeSim() {
+      const rect = simCanvas.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = Math.max(rect.width, 300);
+      h = Math.max(rect.height, 200);
+      simCanvas.width = Math.floor(w * dpr);
+      simCanvas.height = Math.floor(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    window.addEventListener('resize', resizeSim, { passive: true });
+    resizeSim();
+
+    // Fixed transit network topology for Mode 03
+    const graphNodes = [
+      { x: 0.11, y: 0.56, label: 'KADIKÖY', optimalIdx: 0 },
+      { x: 0.24, y: 0.30, label: '' },
+      { x: 0.26, y: 0.68, label: 'AYRILIKÇEŞME', optimalIdx: 1 },
+      { x: 0.38, y: 0.22, label: '' },
+      { x: 0.43, y: 0.48, label: 'ÜSKÜDAR', optimalIdx: 2 },
+      { x: 0.42, y: 0.78, label: '' },
+      { x: 0.58, y: 0.26, label: '' },
+      { x: 0.61, y: 0.52, label: 'YENİKAPI', optimalIdx: 3 },
+      { x: 0.62, y: 0.79, label: '' },
+      { x: 0.76, y: 0.32, label: 'ŞİŞHANE', optimalIdx: 4 },
+      { x: 0.78, y: 0.67, label: '' },
+      { x: 0.90, y: 0.44, label: 'LEVENT', optimalIdx: 5 }
+    ];
+    const graphEdges = [
+      [0, 1], [0, 2], [1, 3], [1, 4], [2, 4], [2, 5],
+      [3, 6], [4, 6], [4, 7], [5, 7], [5, 8],
+      [6, 9], [7, 9], [7, 10], [8, 10], [9, 11], [10, 11]
+    ];
+    const optimalEdges = [
+      [0, 2], [2, 4], [4, 7], [7, 9], [9, 11]
+    ];
+
+    function drawPill(x, y, text, colors) {
+      ctx.font = '500 10.5px "JetBrains Mono", ui-monospace, monospace';
+      const padX = 9;
+      const tw = ctx.measureText(text).width;
+      const bw = tw + padX * 2;
+      const bh = 24;
+      ctx.fillStyle = colors.pillBg;
+      ctx.strokeStyle = colors.pillStroke;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.roundRect(x - bw / 2, y - bh / 2, bw, bh, 6);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = colors.pillText;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(text, x, y + 0.5);
+    }
+
+    function drawAgentsMode(pal) {
+      const nodes = {
+        input: { x: w * 0.14, y: h * 0.52, label: currentLang === 'tr' ? 'İSTEK / SES' : 'PROMPT / VOICE' },
+        router: { x: w * 0.42, y: h * 0.52, label: 'ORCHESTRATOR' },
+        local: { x: w * 0.72, y: h * 0.28, label: 'OLLAMA • QWEN' },
+        cloud: { x: w * 0.72, y: h * 0.76, label: 'GEMINI API' },
+        code: { x: w * 0.89, y: h * 0.16, label: 'PY / GIT' },
+        iot: { x: w * 0.89, y: h * 0.86, label: 'ESP32 MQTT' }
+      };
+
+      const links = [
+        [nodes.input, nodes.router, true],
+        [nodes.router, nodes.local, true],
+        [nodes.router, nodes.cloud, false],
+        [nodes.local, nodes.code, true],
+        [nodes.cloud, nodes.iot, false]
+      ];
+
+      links.forEach(([a, b, warm], idx) => {
+        const cpx1 = a.x + (b.x - a.x) * 0.5;
+        const cpy1 = a.y;
+        const cpx2 = a.x + (b.x - a.x) * 0.5;
+        const cpy2 = b.y;
+
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.bezierCurveTo(cpx1, cpy1, cpx2, cpy2, b.x, b.y);
+        ctx.strokeStyle = warm ? pal.copperLine : pal.sageLine;
+        ctx.lineWidth = 1.6;
+        ctx.stroke();
+
+        // Moving signal pulse along cubic bezier
+        const u = (simTime * 0.55 + idx * 0.23) % 1;
+        const inv = 1 - u;
+        const px =
+          inv * inv * inv * a.x +
+          3 * inv * inv * u * cpx1 +
+          3 * inv * u * u * cpx2 +
+          u * u * u * b.x;
+        const py =
+          inv * inv * inv * a.y +
+          3 * inv * inv * u * cpy1 +
+          3 * inv * u * u * cpy2 +
+          u * u * u * b.y;
+
+        ctx.beginPath();
+        ctx.arc(px, py, 3.5, 0, Math.PI * 2);
+        ctx.fillStyle = warm ? pal.copper : pal.sage;
+        ctx.fill();
+      });
+
+      drawPill(nodes.input.x, nodes.input.y, nodes.input.label, pal);
+      drawPill(nodes.router.x, nodes.router.y, nodes.router.label, {
+        pillBg: pal.copperSoft,
+        pillStroke: pal.copper,
+        pillText: pal.text
+      });
+      drawPill(nodes.local.x, nodes.local.y, nodes.local.label, pal);
+      drawPill(nodes.cloud.x, nodes.cloud.y, nodes.cloud.label, pal);
+      drawPill(nodes.code.x, nodes.code.y, nodes.code.label, pal);
+      drawPill(nodes.iot.x, nodes.iot.y, nodes.iot.label, {
+        pillBg: pal.sageSoft,
+        pillStroke: pal.sage,
+        pillText: pal.text
+      });
+
+      // Telemetry HUD top-left
+      ctx.fillStyle = pal.muted;
+      ctx.font = '400 10.5px "JetBrains Mono", ui-monospace, monospace';
+      ctx.textAlign = 'left';
+      ctx.fillText('LOCAL INFERENCE: 18ms  •  MQTT BROKER: ONLINE', 18, 24);
+    }
+
+    function drawParetoMode(pal) {
+      const padL = 48;
+      const padR = 28;
+      const padT = 38;
+      const padB = 38;
+      const pw = w - padL - padR;
+      const ph = h - padT - padB;
+
+      // Axes
+      ctx.strokeStyle = pal.axis;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(padL, padT);
+      ctx.lineTo(padL, padT + ph);
+      ctx.lineTo(padL + pw, padT + ph);
+      ctx.stroke();
+
+      // Dashed CC-CV baseline curve (higher heat/aging — sits above optimal frontier)
+      ctx.save();
+      ctx.setLineDash([5, 5]);
+      ctx.strokeStyle = pal.muted;
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      for (let i = 0; i <= 40; i++) {
+        const t = i / 40;
+        const x = padL + pw * (0.12 + t * 0.82);
+        const lossNorm = 0.22 + 0.68 * Math.exp(-t * 2.3);
+        const y = padT + ph * (1 - lossNorm);
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+      ctx.restore();
+
+      // Optimal SLSQP Convex Pareto Frontier (lower heat/aging for every charge duration)
+      ctx.strokeStyle = pal.copper;
+      ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      for (let i = 0; i <= 50; i++) {
+        const t = i / 50;
+        const x = padL + pw * (0.08 + t * 0.86);
+        const lossNorm = 0.10 + 0.66 * Math.exp(-t * 2.9);
+        const y = padT + ph * (1 - lossNorm);
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+
+      // Scanning optimal operating point
+      const scan = 0.22 + (Math.sin(simTime * 0.9) * 0.5 + 0.5) * 0.55;
+      const sx = padL + pw * (0.08 + scan * 0.86);
+      const sLoss = 0.10 + 0.66 * Math.exp(-scan * 2.9);
+      const sy = padT + ph * (1 - sLoss);
+
+      ctx.beginPath();
+      ctx.arc(sx, sy, 11, 0, Math.PI * 2);
+      ctx.fillStyle = pal.copperSoft;
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.arc(sx, sy, 4.5, 0, Math.PI * 2);
+      ctx.fillStyle = pal.copper;
+      ctx.fill();
+
+      const j1Min = (24 + scan * 22).toFixed(1);
+      const tempC = (37.8 - scan * 4.9).toFixed(1);
+      drawPill(
+        Math.min(Math.max(sx, 115), w - 115),
+        sy - 24,
+        `SLSQP • ${j1Min} dk • ${tempC}°C`,
+        { pillBg: pal.pillBg, pillStroke: pal.copper, pillText: pal.text }
+      );
+
+      ctx.fillStyle = pal.muted;
+      ctx.font = '400 10.5px "JetBrains Mono", ui-monospace, monospace';
+      ctx.textAlign = 'left';
+      ctx.fillText(
+        currentLang === 'tr'
+          ? 'PARETO CEPHESİ: SÜRE (J1) vs YAŞLANMA & ISI (J2+J3)'
+          : 'PARETO FRONTIER: CHARGE TIME (J1) vs AGING & HEAT (J2+J3)',
+        18,
+        22
+      );
+      ctx.textAlign = 'right';
+      ctx.fillText('--- CC-CV', w - 22, padT + 20);
+    }
+
+    function drawGraphMode(pal) {
+      // Base transit network edges
+      ctx.lineWidth = 1.1;
+      ctx.strokeStyle = pal.axis;
+      graphEdges.forEach(([i, j]) => {
+        const a = graphNodes[i];
+        const b = graphNodes[j];
+        ctx.beginPath();
+        ctx.moveTo(a.x * w, a.y * h);
+        ctx.lineTo(b.x * w, b.y * h);
+        ctx.stroke();
+      });
+
+      // Highlighted optimal multimodal path
+      const progress = (simTime * 0.65) % (optimalEdges.length + 1.2);
+      ctx.lineWidth = 2.6;
+      ctx.strokeStyle = pal.copper;
+      optimalEdges.forEach(([i, j], idx) => {
+        if (progress < idx) return;
+        const seg = Math.min(1, progress - idx);
+        const a = graphNodes[i];
+        const b = graphNodes[j];
+        ctx.beginPath();
+        ctx.moveTo(a.x * w, a.y * h);
+        ctx.lineTo((a.x + (b.x - a.x) * seg) * w, (a.y + (b.y - a.y) * seg) * h);
+        ctx.stroke();
+      });
+
+      // Nodes
+      graphNodes.forEach((n) => {
+        const nx = n.x * w;
+        const ny = n.y * h;
+        const isOpt = n.optimalIdx !== undefined;
+        ctx.beginPath();
+        ctx.arc(nx, ny, isOpt ? 5 : 3.2, 0, Math.PI * 2);
+        ctx.fillStyle = isOpt ? pal.copper : pal.muted;
+        ctx.fill();
+
+        if (n.label) {
+          ctx.font = '500 9.5px "JetBrains Mono", ui-monospace, monospace';
+          ctx.fillStyle = pal.text;
+          ctx.textAlign = 'center';
+          const yOffset = n.optimalIdx === 1 ? 15 : -12;
+          ctx.fillText(n.label, nx, ny + yOffset);
+        }
+      });
+
+      ctx.fillStyle = pal.sage;
+      ctx.font = '500 10.5px "JetBrains Mono", ui-monospace, monospace';
+      ctx.textAlign = 'left';
+      ctx.fillText(
+        currentLang === 'tr'
+          ? 'STATE-SPACE BFS + DIJKSTRA  •  7.240 DURAK  •  1 AKTARMA'
+          : 'STATE-SPACE BFS + DIJKSTRA  •  7,240 STOPS  •  1 TRANSFER',
+        18,
+        24
+      );
+    }
+
+    function renderSimFrame() {
+      ctx.clearRect(0, 0, w, h);
+      const isLight = currentTheme === 'light';
+      const pal = {
+        text: isLight ? '#161b22' : '#f4f1ea',
+        muted: isLight ? '#6e7785' : '#7b8492',
+        axis: isLight ? 'rgba(22, 27, 34, 0.14)' : 'rgba(244, 241, 234, 0.12)',
+        copper: isLight ? '#be5d13' : '#e68e37',
+        copperLine: isLight ? 'rgba(190, 93, 19, 0.42)' : 'rgba(230, 142, 55, 0.42)',
+        copperSoft: isLight ? 'rgba(190, 93, 19, 0.14)' : 'rgba(230, 142, 55, 0.18)',
+        sage: isLight ? '#217d6b' : '#45b099',
+        sageLine: isLight ? 'rgba(33, 125, 107, 0.38)' : 'rgba(69, 176, 153, 0.38)',
+        sageSoft: isLight ? 'rgba(33, 125, 107, 0.14)' : 'rgba(69, 176, 153, 0.18)',
+        pillBg: isLight ? 'rgba(253, 252, 250, 0.94)' : 'rgba(20, 23, 28, 0.92)',
+        pillStroke: isLight ? 'rgba(22, 27, 34, 0.18)' : 'rgba(244, 241, 234, 0.18)',
+        pillText: isLight ? '#161b22' : '#f4f1ea'
+      };
+
+      if (currentSimMode === 'agents') drawAgentsMode(pal);
+      else if (currentSimMode === 'pareto') drawParetoMode(pal);
+      else drawGraphMode(pal);
+
+      simTime += 0.016;
+      window.requestAnimationFrame(renderSimFrame);
+    }
+
+    updateSimCaption();
+    renderSimFrame();
+  }
+
+  /* Hook language switcher to also refresh simulation caption */
+  const origApplyLanguage = applyLanguage;
+  function applyLanguageWithSim(lang) {
+    origApplyLanguage(lang);
+    updateSimCaption();
+  }
+  if (langToggleBtn) {
+    langToggleBtn.replaceWith(langToggleBtn.cloneNode(true));
+    const freshLangBtn = document.getElementById('lang-toggle');
+    freshLangBtn.addEventListener('click', () => {
+      applyLanguageWithSim(currentLang === 'tr' ? 'en' : 'tr');
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     10. INITIALIZE
      ------------------------------------------------------------------------ */
   applyTheme(currentTheme);
-  applyLanguage(currentLang);
+  applyLanguageWithSim(currentLang);
+  initIstanbulClock();
   initAmbientCanvas();
+  initHeroLabSimulation();
 })();
+
